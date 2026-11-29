@@ -33,3 +33,6 @@ data/raw/
 
 # Environment variables
 .env
+
+# Generated datasets
+/data/processed/

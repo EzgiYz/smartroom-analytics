@@ -1,0 +1,51 @@
+{
+    "total_records": 20560,
+    "features": [
+        "Temperature",
+        "Humidity",
+        "Light",
+        "CO2",
+        "HumidityRatio"
+    ],
+    "target": "Occupancy",
+    "split_strategy": "chronological",
+    "train_ratio": 0.8,
+    "datasets": [
+        {
+            "name": "train",
+            "records": 6514,
+            "empty": 5373,
+            "occupied": 1141,
+            "occupied_percentage": 17.5161,
+            "start_date": "2015-02-04 17:51:00",
+            "end_date": "2015-02-09 06:23:59"
+        },
+        {
+            "name": "validation",
+            "records": 1629,
+            "empty": 1041,
+            "occupied": 588,
+            "occupied_percentage": 36.0958,
+            "start_date": "2015-02-09 06:24:59",
+            "end_date": "2015-02-10 09:33:00"
+        },
+        {
+            "name": "test",
+            "records": 2665,
+            "empty": 1693,
+            "occupied": 972,
+            "occupied_percentage": 36.4728,
+            "start_date": "2015-02-02 14:19:00",
+            "end_date": "2015-02-04 10:43:00"
+        },
+        {
+            "name": "streaming",
+            "records": 9752,
+            "empty": 7703,
+            "occupied": 2049,
+            "occupied_percentage": 21.0111,
+            "start_date": "2015-02-11 14:48:00",
+            "end_date": "2015-02-18 09:19:00"
+        }
+    ]
+}

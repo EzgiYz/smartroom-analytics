@@ -1,0 +1,45 @@
+============================================================
+SMARTROOM ANALYTICS - DATA PREPARATION
+============================================================
+
+========== TRAIN ==========
+Records: 6514
+Empty: 5373
+Occupied: 1141
+Occupied percentage: 17.52%
+Start: 2015-02-04 17:51:00
+End: 2015-02-09 06:23:59
+[OK] Saved: train.csv
+
+========== VALIDATION ==========
+Records: 1629
+Empty: 1041
+Occupied: 588
+Occupied percentage: 36.10%
+Start: 2015-02-09 06:24:59
+End: 2015-02-10 09:33:00
+[OK] Saved: validation.csv
+
+========== TEST ==========
+Records: 2665
+Empty: 1693
+Occupied: 972
+Occupied percentage: 36.47%
+Start: 2015-02-02 14:19:00
+End: 2015-02-04 10:43:00
+[OK] Saved: test.csv
+
+========== STREAMING ==========
+Records: 9752
+Empty: 7703
+Occupied: 2049
+Occupied percentage: 21.01%
+Start: 2015-02-11 14:48:00
+End: 2015-02-18 09:19:00
+[OK] Saved: streaming.csv
+[OK] Saved: historical.csv
+
+============================================================
+TOTAL UNIQUE SPLIT RECORDS: 20560
+SUCCESS: Data preparation completed.
+============================================================
