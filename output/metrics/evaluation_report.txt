@@ -1,0 +1,68 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/30 02:30:53 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+============================================================
+SMARTROOM ANALYTICS - MODEL EVALUATION
+============================================================
+Selected model: random_forest
+[OK] Saved pipeline loaded
+
+Pipeline stages:
+ - ImputerModel
+ - VectorAssembler
+ - RandomForestClassificationModel
+
+Test records: 2665
+
+========== INDEPENDENT TEST RESULTS ==========
+Records   : 2665
+Accuracy  : 0.9332
+Precision : 0.9461
+Recall    : 0.8663
+F1 Score  : 0.9044
+ROC-AUC   : 0.9881
+
+Confusion Matrix:
+TN: 1645 | FP: 48
+FN: 130 | TP: 842
+
+========== BASELINE ==========
+Always-empty baseline: 0.6353
+Correct predictions: 2487
+Incorrect predictions: 178
+
+========== CLASSIFICATION REPORT ==========
+              precision    recall  f1-score   support
+
+       Empty     0.9268    0.9716    0.9487      1693
+    Occupied     0.9461    0.8663    0.9044       972
+
+    accuracy                         0.9332      2665
+   macro avg     0.9364    0.9190    0.9265      2665
+weighted avg     0.9338    0.9332    0.9325      2665
+
+
+Sample test predictions:
+               date  Occupancy  prediction  occupied_probability
+2015-02-02 14:19:00          1           1              0.509479
+2015-02-02 14:19:59          1           1              0.509479
+2015-02-02 14:21:00          1           1              0.509479
+2015-02-02 14:22:00          1           0              0.409356
+2015-02-02 14:23:00          1           0              0.409356
+2015-02-02 14:23:59          1           1              0.509479
+2015-02-02 14:25:00          1           1              0.509479
+2015-02-02 14:25:59          1           1              0.509479
+2015-02-02 14:26:59          1           0              0.451848
+2015-02-02 14:28:00          1           1              0.517359
+
+========== GENERATING CHARTS ==========
+[OK] Confusion matrix
+[OK] ROC curve
+[OK] Precision-recall curve
+[OK] Validation model comparison
+[OK] Feature importance
+[OK] Predictions over time
+
+============================================================
+SUCCESS: Independent model evaluation completed.
+============================================================
