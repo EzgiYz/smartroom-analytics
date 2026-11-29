@@ -1,0 +1,36 @@
+============================================================
+SMARTROOM ANALYTICS - EXPLORATORY DATA ANALYSIS
+============================================================
+Records: 8143
+Features: 5
+[OK] Class distribution
+[OK] Feature distributions
+[OK] Correlation matrix
+[OK] Feature boxplots
+[OK] Time series analysis
+[OK] Light and CO2 scatter plot
+
+========== CLASS MEANS ==========
+            Temperature  Humidity     Light        CO2  HumidityRatio
+RoomStatus                                                           
+Empty           20.3349   25.3497   27.7764   490.3203         0.0037
+Occupied        21.6732   27.1479  459.8543  1037.7048         0.0044
+
+========== TARGET CORRELATION ==========
+Light            0.9074
+CO2              0.7122
+Temperature      0.5382
+HumidityRatio    0.3003
+Humidity         0.1330
+
+========== IQR OUTLIER ANALYSIS ==========
+Temperature: 0 (0.00%)
+Humidity: 0 (0.00%)
+Light: 15 (0.18%)
+CO2: 1063 (13.05%)
+HumidityRatio: 118 (1.45%)
+
+============================================================
+SUCCESS: Exploratory data analysis completed.
+Output directory: /home/ezgi/projects/smartroom-analytics/output/eda
+============================================================
