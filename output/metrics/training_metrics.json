@@ -1,0 +1,61 @@
+{
+    "spark_version": "3.5.7",
+    "features": [
+        "Temperature",
+        "Humidity",
+        "Light",
+        "CO2",
+        "HumidityRatio"
+    ],
+    "target": "Occupancy",
+    "train_records": 6514,
+    "validation_records": 1629,
+    "final_training_records": 8143,
+    "selection_criterion": "occupied_f1_then_roc_auc",
+    "candidate_results": {
+        "logistic_regression": {
+            "records": 1629,
+            "accuracy": 0.9275629220380601,
+            "precision": 0.9094076655052264,
+            "recall": 0.8877551020408163,
+            "f1": 0.8984509466437177,
+            "roc_auc": 0.9878828572735531,
+            "confusion_matrix": {
+                "TN": 989,
+                "FP": 52,
+                "FN": 66,
+                "TP": 522
+            },
+            "training_seconds": 2.948
+        },
+        "random_forest": {
+            "records": 1629,
+            "accuracy": 0.9938612645794966,
+            "precision": 0.9898305084745763,
+            "recall": 0.9931972789115646,
+            "f1": 0.9915110356536503,
+            "roc_auc": 0.9992460480830181,
+            "confusion_matrix": {
+                "TN": 1035,
+                "FP": 6,
+                "FN": 4,
+                "TP": 584
+            },
+            "training_seconds": 1.464
+        }
+    },
+    "selected_model": "random_forest",
+    "model_path": "models/best_model",
+    "final_training_seconds": 1.134,
+    "feature_analysis": {
+        "type": "feature_importance",
+        "values": {
+            "Temperature": 0.06812726524901573,
+            "Humidity": 0.020885573243683574,
+            "Light": 0.6462645989929304,
+            "CO2": 0.2531046067391075,
+            "HumidityRatio": 0.01161795577526278
+        }
+    },
+    "test_evaluated": false
+}
