@@ -1,0 +1,10 @@
+pyspark==3.5.7
+numpy==1.26.4
+pandas==2.2.3
+kafka-python==2.2.15
+streamlit==1.45.1
+plotly==6.1.2
+pyarrow==19.0.1
+scikit-learn==1.6.1
+matplotlib==3.10.3
+seaborn==0.13.2

@@ -1,0 +1,35 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Spark generated files
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Kafka runtime data
+runtime/
+
+# Streaming generated files
+checkpoints/
+output/predictions/
+
+# Raw dataset
+data/raw/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment variables
+.env
