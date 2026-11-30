@@ -1,0 +1,30 @@
+============================================================
+SMARTROOM ANALYTICS - KAFKA PRODUCER
+============================================================
+Broker: 127.0.0.1:19092
+Topic: smartroom-test-events
+Dataset: /home/ezgi/projects/smartroom-analytics/data/processed/streaming.csv
+Room: room-001
+Run ID: bd03aa2c5c5c4fde86e60d227bd52b24
+Interval: 0.5 seconds
+Limit: 5
+[OK] Kafka producer initialized
+
+Starting sensor stream...
+
+[SENT 00001] partition=0 | offset=1 | temp=21.76 | light=437.33 | co2=1029.67 | actual=Occupied
+[SENT 00002] partition=0 | offset=2 | temp=21.79 | light=437.33 | co2=1000.00 | actual=Occupied
+[SENT 00003] partition=0 | offset=3 | temp=21.77 | light=434.00 | co2=1003.75 | actual=Occupied
+[SENT 00004] partition=0 | offset=4 | temp=21.77 | light=439.00 | co2=1009.50 | actual=Occupied
+[SENT 00005] partition=0 | offset=5 | temp=21.79 | light=437.33 | co2=1005.67 | actual=Occupied
+
+============================================================
+PRODUCER SUMMARY
+============================================================
+Run ID: bd03aa2c5c5c4fde86e60d227bd52b24
+Topic: smartroom-test-events
+Acknowledged messages: 5
+Duration: 2.13 seconds
+Average throughput: 2.35 events/sec
+SUCCESS: Sensor streaming completed.
+============================================================

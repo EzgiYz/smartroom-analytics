@@ -1,0 +1,13 @@
+============================================================
+SMARTROOM ANALYTICS - PRODUCER VALIDATION
+============================================================
+[OK] Event 1: Schema, metadata and sensor values valid
+[OK] Event 2: Schema, metadata and sensor values valid
+[OK] Event 3: Schema, metadata and sensor values valid
+[OK] Event 4: Schema, metadata and sensor values valid
+[OK] Event 5: Schema, metadata and sensor values valid
+
+============================================================
+Validated events: 5
+SUCCESS: All producer tests passed.
+============================================================
