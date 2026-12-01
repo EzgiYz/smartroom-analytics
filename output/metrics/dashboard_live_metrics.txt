@@ -1,0 +1,37 @@
+============================================================
+SMARTROOM - LIVE DASHBOARD TEST RESULTS
+============================================================
+Run ID: 98b833d8ab7c499cb29399b4a8751b96
+Total events: 300
+
+Actual class distribution:
+Occupancy
+1    214
+0     86
+Name: count, dtype: int64
+
+Predicted class distribution:
+prediction
+1    217
+0     83
+Name: count, dtype: int64
+
+Classification report:
+              precision    recall  f1-score   support
+
+       Empty     1.0000    0.9651    0.9822        86
+    Occupied     0.9862    1.0000    0.9930       214
+
+    accuracy                         0.9900       300
+   macro avg     0.9931    0.9826    0.9876       300
+weighted avg     0.9901    0.9900    0.9899       300
+
+Confusion Matrix:
+[[ 83   3]
+ [  0 214]]
+ROC-AUC: 0.9797598348185178
+
+Average latency (ms): 3103.9177576700845
+Maximum latency (ms): 5805.1769733428955
+
+SUCCESS: Live integration test completed.

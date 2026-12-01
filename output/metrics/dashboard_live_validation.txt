@@ -1,0 +1,57 @@
+============================================================
+SMARTROOM - STORAGE INTEGRITY TEST
+============================================================
+
+Parquet files: 19
+[OK] batch_id=00000001: 9 records
+[OK] batch_id=00000002: 8 records
+[OK] batch_id=00000003: 3 records
+[OK] batch_id=00000004: 5 records
+[OK] batch_id=00000005: 5 records
+[OK] batch_id=00000006: 1 records
+[OK] batch_id=00000007: 25 records
+[OK] batch_id=00000008: 24 records
+[OK] batch_id=00000009: 25 records
+[OK] batch_id=00000010: 24 records
+[OK] batch_id=00000011: 25 records
+[OK] batch_id=00000012: 25 records
+[OK] batch_id=00000013: 24 records
+[OK] batch_id=00000014: 25 records
+[OK] batch_id=00000015: 24 records
+[OK] batch_id=00000016: 25 records
+[OK] batch_id=00000017: 24 records
+[OK] batch_id=00000018: 25 records
+[OK] batch_id=00000019: 4 records
+
+========== DATASET SUMMARY ==========
+Total records: 330
+Unique events: 330
+Unique runs: 3
+Unique batches: 19
+[OK] Prediction schema validated
+[OK] No duplicate event IDs
+[OK] No duplicate Kafka offsets
+[OK] Prediction values validated
+[OK] Probability values validated
+[OK] Room status validated
+[OK] Correctness flags validated
+[OK] Source data integrity: 1125359d...
+[OK] Source data integrity: 98b833d8...
+[OK] Source data integrity: f6175d3b...
+[OK] Checkpoint offsets validated
+[OK] Checkpoint commits validated
+[OK] Batch metrics consistency
+[OK] Latency values validated
+
+========== STORAGE SUMMARY ==========
+Records: 330
+Correct predictions: 327
+Incorrect predictions: 3
+Accuracy: 0.9909
+Average latency: 3189.89 ms
+Maximum latency: 6210.75 ms
+Duplicate metrics entries: 0
+
+============================================================
+SUCCESS: All storage integrity tests passed.
+============================================================

@@ -257,3 +257,609 @@ STREAMING PROGRESS:
     "walCommit": 44
   }
 }
+
+============================================================
+MICRO-BATCH: 6
+============================================================
+Input records: 1
+Valid records: 1
+Invalid records: 0
+Predictions: 1
+Predicted occupied: 1
+Predicted empty: 0
+Batch accuracy: 100.00%
+Average event latency: 990.78 ms
+
+Sample predictions:
++--------+----------------+----------------+---------+----------+--------------------+
+|sequence|Light           |CO2             |Occupancy|prediction|occupied_probability|
++--------+----------------+----------------+---------+----------+--------------------+
+|1       |437.333333333333|1029.66666666667|1        |1         |0.9762803431026106  |
++--------+----------------+----------------+---------+----------+--------------------+
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000006
+Processing time: 1.260 s
+SUCCESS: Batch 6 completed.
+
+============================================================
+MICRO-BATCH: 7
+============================================================
+Input records: 25
+Valid records: 25
+Invalid records: 0
+Predictions: 25
+Predicted occupied: 25
+Predicted empty: 0
+Batch accuracy: 100.00%
+Average event latency: 3273.45 ms
+
+Sample predictions:
++--------+----------------+----------------+---------+----------+--------------------+
+|sequence|Light           |CO2             |Occupancy|prediction|occupied_probability|
++--------+----------------+----------------+---------+----------+--------------------+
+|2       |437.333333333333|1000.0          |1        |1         |0.9762803431026106  |
+|3       |434.0           |1003.75         |1        |1         |0.9762803431026106  |
+|4       |439.0           |1009.5          |1        |1         |0.9762803431026106  |
+|5       |437.333333333333|1005.66666666667|1        |1         |0.9762803431026106  |
+|6       |437.333333333333|1014.33333333333|1        |1         |0.9762803431026106  |
++--------+----------------+----------------+---------+----------+--------------------+
+only showing top 5 rows
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000007
+Processing time: 1.400 s
+SUCCESS: Batch 7 completed.
+
+STREAMING PROGRESS:
+{
+  "batch_id": 7,
+  "input_rows": 25,
+  "input_rows_per_second": 4.999000199960007,
+  "processed_rows_per_second": 15.95405232929164,
+  "duration_ms": {
+    "addBatch": 1437,
+    "commitOffsets": 49,
+    "getBatch": 0,
+    "latestOffset": 5,
+    "queryPlanning": 19,
+    "triggerExecution": 1567,
+    "walCommit": 53
+  }
+}
+
+============================================================
+MICRO-BATCH: 8
+============================================================
+Input records: 24
+Valid records: 24
+Invalid records: 0
+Predictions: 24
+Predicted occupied: 24
+Predicted empty: 0
+Batch accuracy: 87.50%
+Average event latency: 3134.69 ms
+
+Sample predictions:
++--------+-----+-------+---------+----------+--------------------+
+|sequence|Light|CO2    |Occupancy|prediction|occupied_probability|
++--------+-----+-------+---------+----------+--------------------+
+|27      |439.0|1100.0 |1        |1         |0.9962803431026106  |
+|28      |444.0|1101.0 |1        |1         |0.9962803431026106  |
+|29      |444.0|1107.0 |1        |1         |0.9962803431026106  |
+|30      |444.0|1110.0 |1        |1         |0.9962803431026106  |
+|31      |444.0|1101.75|1        |1         |0.9962803431026106  |
++--------+-----+-------+---------+----------+--------------------+
+only showing top 5 rows
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000008
+Processing time: 1.232 s
+SUCCESS: Batch 8 completed.
+
+STREAMING PROGRESS:
+{
+  "batch_id": 8,
+  "input_rows": 24,
+  "input_rows_per_second": 4.8,
+  "processed_rows_per_second": 17.429193899782135,
+  "duration_ms": {
+    "addBatch": 1265,
+    "commitOffsets": 42,
+    "getBatch": 0,
+    "latestOffset": 4,
+    "queryPlanning": 16,
+    "triggerExecution": 1377,
+    "walCommit": 49
+  }
+}
+
+============================================================
+MICRO-BATCH: 9
+============================================================
+Input records: 25
+Valid records: 25
+Invalid records: 0
+Predictions: 25
+Predicted occupied: 25
+Predicted empty: 0
+Batch accuracy: 100.00%
+Average event latency: 2965.22 ms
+
+Sample predictions:
++--------+-----+----------------+---------+----------+--------------------+
+|sequence|Light|CO2             |Occupancy|prediction|occupied_probability|
++--------+-----+----------------+---------+----------+--------------------+
+|51      |429.0|887.333333333333|1        |1         |0.9758102248023226  |
+|52      |429.0|893.5           |1        |1         |0.9758102248023226  |
+|53      |429.0|832.5           |1        |1         |0.99530377733344    |
+|54      |429.0|829.0           |1        |1         |0.99530377733344    |
+|55      |429.0|829.25          |1        |1         |0.99530377733344    |
++--------+-----+----------------+---------+----------+--------------------+
+only showing top 5 rows
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000009
+Processing time: 1.014 s
+SUCCESS: Batch 9 completed.
+
+STREAMING PROGRESS:
+{
+  "batch_id": 9,
+  "input_rows": 25,
+  "input_rows_per_second": 5.001000200040008,
+  "processed_rows_per_second": 22.007042253521128,
+  "duration_ms": {
+    "addBatch": 1040,
+    "commitOffsets": 42,
+    "getBatch": 0,
+    "latestOffset": 3,
+    "queryPlanning": 10,
+    "triggerExecution": 1136,
+    "walCommit": 39
+  }
+}
+
+============================================================
+MICRO-BATCH: 10
+============================================================
+Input records: 24
+Valid records: 24
+Invalid records: 0
+Predictions: 24
+Predicted occupied: 24
+Predicted empty: 0
+Batch accuracy: 100.00%
+Average event latency: 3155.80 ms
+
+Sample predictions:
++--------+------+------+---------+----------+--------------------+
+|sequence|Light |CO2   |Occupancy|prediction|occupied_probability|
++--------+------+------+---------+----------+--------------------+
+|76      |429.0 |798.0 |1        |1         |0.9750718185705533  |
+|77      |429.0 |802.0 |1        |1         |0.97530377733344    |
+|78      |421.5 |797.5 |1        |1         |0.9750718185705533  |
+|79      |429.0 |791.5 |1        |1         |0.9750718185705533  |
+|80      |418.75|788.25|1        |1         |0.9750718185705533  |
++--------+------+------+---------+----------+--------------------+
+only showing top 5 rows
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000010
+Processing time: 1.105 s
+SUCCESS: Batch 10 completed.
+
+STREAMING PROGRESS:
+{
+  "batch_id": 10,
+  "input_rows": 24,
+  "input_rows_per_second": 4.8,
+  "processed_rows_per_second": 18.794048551292093,
+  "duration_ms": {
+    "addBatch": 1145,
+    "commitOffsets": 39,
+    "getBatch": 0,
+    "latestOffset": 17,
+    "queryPlanning": 14,
+    "triggerExecution": 1277,
+    "walCommit": 59
+  }
+}
+
+============================================================
+MICRO-BATCH: 11
+============================================================
+Input records: 25
+Valid records: 25
+Invalid records: 0
+Predictions: 25
+Predicted occupied: 25
+Predicted empty: 0
+Batch accuracy: 100.00%
+Average event latency: 3166.71 ms
+
+Sample predictions:
++--------+-----+----------------+---------+----------+--------------------+
+|sequence|Light|CO2             |Occupancy|prediction|occupied_probability|
++--------+-----+----------------+---------+----------+--------------------+
+|100     |438.0|766.75          |1        |1         |0.9755419368708413  |
+|101     |438.0|772.5           |1        |1         |0.9755419368708413  |
+|102     |435.5|774.75          |1        |1         |0.9755419368708413  |
+|103     |435.0|766.333333333333|1        |1         |0.9755419368708413  |
+|104     |434.5|752.0           |1        |1         |0.9755419368708413  |
++--------+-----+----------------+---------+----------+--------------------+
+only showing top 5 rows
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000011
+Processing time: 1.167 s
+SUCCESS: Batch 11 completed.
+
+STREAMING PROGRESS:
+{
+  "batch_id": 11,
+  "input_rows": 25,
+  "input_rows_per_second": 4.999000199960007,
+  "processed_rows_per_second": 19.157088122605366,
+  "duration_ms": {
+    "addBatch": 1195,
+    "commitOffsets": 39,
+    "getBatch": 0,
+    "latestOffset": 4,
+    "queryPlanning": 16,
+    "triggerExecution": 1305,
+    "walCommit": 49
+  }
+}
+
+============================================================
+MICRO-BATCH: 12
+============================================================
+Input records: 25
+Valid records: 25
+Invalid records: 0
+Predictions: 25
+Predicted occupied: 25
+Predicted empty: 0
+Batch accuracy: 100.00%
+Average event latency: 2994.57 ms
+
+Sample predictions:
++--------+------+----------------+---------+----------+--------------------+
+|sequence|Light |CO2             |Occupancy|prediction|occupied_probability|
++--------+------+----------------+---------+----------+--------------------+
+|125     |428.25|786.333333333333|1        |1         |0.9750718185705533  |
+|126     |433.0 |787.666666666667|1        |1         |0.9757738956337279  |
+|127     |433.0 |786.5           |1        |1         |0.9757738956337279  |
+|128     |433.0 |791.75          |1        |1         |0.9755419368708413  |
+|129     |433.0 |788.0           |1        |1         |0.9755419368708413  |
++--------+------+----------------+---------+----------+--------------------+
+only showing top 5 rows
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000012
+Processing time: 0.897 s
+SUCCESS: Batch 12 completed.
+
+STREAMING PROGRESS:
+{
+  "batch_id": 12,
+  "input_rows": 25,
+  "input_rows_per_second": 5.001000200040008,
+  "processed_rows_per_second": 23.76425855513308,
+  "duration_ms": {
+    "addBatch": 932,
+    "commitOffsets": 41,
+    "getBatch": 0,
+    "latestOffset": 6,
+    "queryPlanning": 15,
+    "triggerExecution": 1052,
+    "walCommit": 55
+  }
+}
+
+============================================================
+MICRO-BATCH: 13
+============================================================
+Input records: 24
+Valid records: 24
+Invalid records: 0
+Predictions: 24
+Predicted occupied: 24
+Predicted empty: 0
+Batch accuracy: 100.00%
+Average event latency: 3040.20 ms
+
+Sample predictions:
++--------+----------------+----------------+---------+----------+--------------------+
+|sequence|Light           |CO2             |Occupancy|prediction|occupied_probability|
++--------+----------------+----------------+---------+----------+--------------------+
+|150     |433.0           |798.25          |1        |1         |0.9757738956337279  |
+|151     |433.0           |784.5           |1        |1         |0.9755419368708413  |
+|152     |423.666666666667|780.666666666667|1        |1         |0.9750718185705533  |
+|153     |433.0           |782.75          |1        |1         |0.9757738956337279  |
+|154     |426.0           |787.0           |1        |1         |0.9750718185705533  |
++--------+----------------+----------------+---------+----------+--------------------+
+only showing top 5 rows
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000013
+Processing time: 0.920 s
+SUCCESS: Batch 13 completed.
+
+STREAMING PROGRESS:
+{
+  "batch_id": 13,
+  "input_rows": 24,
+  "input_rows_per_second": 4.8,
+  "processed_rows_per_second": 23.188405797101453,
+  "duration_ms": {
+    "addBatch": 939,
+    "commitOffsets": 37,
+    "getBatch": 0,
+    "latestOffset": 5,
+    "queryPlanning": 8,
+    "triggerExecution": 1035,
+    "walCommit": 43
+  }
+}
+
+============================================================
+MICRO-BATCH: 14
+============================================================
+Input records: 25
+Valid records: 25
+Invalid records: 0
+Predictions: 25
+Predicted occupied: 25
+Predicted empty: 0
+Batch accuracy: 100.00%
+Average event latency: 2944.67 ms
+
+Sample predictions:
++--------+-----+----------------+---------+----------+--------------------+
+|sequence|Light|CO2             |Occupancy|prediction|occupied_probability|
++--------+-----+----------------+---------+----------+--------------------+
+|174     |419.0|686.666666666667|1        |1         |0.9940584568484105  |
+|175     |419.0|679.75          |1        |1         |0.9940584568484105  |
+|176     |419.0|674.0           |1        |1         |0.9940584568484105  |
+|177     |419.0|669.25          |1        |1         |0.9940584568484105  |
+|178     |419.0|667.5           |1        |1         |0.9940584568484105  |
++--------+-----+----------------+---------+----------+--------------------+
+only showing top 5 rows
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000014
+Processing time: 0.834 s
+SUCCESS: Batch 14 completed.
+
+STREAMING PROGRESS:
+{
+  "batch_id": 14,
+  "input_rows": 25,
+  "input_rows_per_second": 5.0,
+  "processed_rows_per_second": 26.17801047120419,
+  "duration_ms": {
+    "addBatch": 861,
+    "commitOffsets": 38,
+    "getBatch": 0,
+    "latestOffset": 4,
+    "queryPlanning": 9,
+    "triggerExecution": 954,
+    "walCommit": 39
+  }
+}
+
+============================================================
+MICRO-BATCH: 15
+============================================================
+Input records: 24
+Valid records: 24
+Invalid records: 0
+Predictions: 24
+Predicted occupied: 19
+Predicted empty: 5
+Batch accuracy: 100.00%
+Average event latency: 2987.52 ms
+
+Sample predictions:
++--------+-----+------+---------+----------+--------------------+
+|sequence|Light|CO2   |Occupancy|prediction|occupied_probability|
++--------+-----+------+---------+----------+--------------------+
+|199     |419.0|639.0 |1        |1         |0.9940584568484105  |
+|200     |419.0|633.5 |1        |1         |0.9568843662842025  |
+|201     |419.0|631.0 |1        |1         |0.9768843662842025  |
+|202     |419.0|626.0 |1        |1         |0.9568843662842025  |
+|203     |419.0|614.75|1        |1         |0.9768843662842025  |
++--------+-----+------+---------+----------+--------------------+
+only showing top 5 rows
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000015
+Processing time: 0.883 s
+SUCCESS: Batch 15 completed.
+
+STREAMING PROGRESS:
+{
+  "batch_id": 15,
+  "input_rows": 24,
+  "input_rows_per_second": 4.8,
+  "processed_rows_per_second": 23.976023976023978,
+  "duration_ms": {
+    "addBatch": 905,
+    "commitOffsets": 43,
+    "getBatch": 0,
+    "latestOffset": 3,
+    "queryPlanning": 9,
+    "triggerExecution": 1000,
+    "walCommit": 39
+  }
+}
+
+============================================================
+MICRO-BATCH: 16
+============================================================
+Input records: 25
+Valid records: 25
+Invalid records: 0
+Predictions: 25
+Predicted occupied: 0
+Predicted empty: 25
+Batch accuracy: 100.00%
+Average event latency: 3126.36 ms
+
+Sample predictions:
++--------+-----+----------------+---------+----------+--------------------+
+|sequence|Light|CO2             |Occupancy|prediction|occupied_probability|
++--------+-----+----------------+---------+----------+--------------------+
+|223     |0.0  |586.0           |0        |0         |3.594042464087071E-4|
+|224     |0.0  |592.333333333333|0        |0         |3.594042464087071E-4|
+|225     |0.0  |590.0           |0        |0         |3.594042464087071E-4|
+|226     |0.0  |590.0           |0        |0         |3.594042464087071E-4|
+|227     |0.0  |590.5           |0        |0         |3.594042464087071E-4|
++--------+-----+----------------+---------+----------+--------------------+
+only showing top 5 rows
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000016
+Processing time: 0.993 s
+SUCCESS: Batch 16 completed.
+
+STREAMING PROGRESS:
+{
+  "batch_id": 16,
+  "input_rows": 25,
+  "input_rows_per_second": 5.0,
+  "processed_rows_per_second": 22.104332449160037,
+  "duration_ms": {
+    "addBatch": 1023,
+    "commitOffsets": 40,
+    "getBatch": 1,
+    "latestOffset": 5,
+    "queryPlanning": 13,
+    "triggerExecution": 1131,
+    "walCommit": 48
+  }
+}
+
+============================================================
+MICRO-BATCH: 17
+============================================================
+Input records: 24
+Valid records: 24
+Invalid records: 0
+Predictions: 24
+Predicted occupied: 0
+Predicted empty: 24
+Batch accuracy: 100.00%
+Average event latency: 3053.05 ms
+
+Sample predictions:
++--------+-----+-----+---------+----------+--------------------+
+|sequence|Light|CO2  |Occupancy|prediction|occupied_probability|
++--------+-----+-----+---------+----------+--------------------+
+|248     |0.0  |619.0|0        |0         |3.594042464087071E-4|
+|249     |0.0  |562.5|0        |0         |3.594042464087071E-4|
+|250     |0.0  |582.0|0        |0         |3.594042464087071E-4|
+|251     |0.0  |616.0|0        |0         |3.594042464087071E-4|
+|252     |0.0  |648.5|0        |0         |0.001083567423898397|
++--------+-----+-----+---------+----------+--------------------+
+only showing top 5 rows
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000017
+Processing time: 0.943 s
+SUCCESS: Batch 17 completed.
+
+STREAMING PROGRESS:
+{
+  "batch_id": 17,
+  "input_rows": 24,
+  "input_rows_per_second": 4.8,
+  "processed_rows_per_second": 22.408963585434176,
+  "duration_ms": {
+    "addBatch": 968,
+    "commitOffsets": 41,
+    "getBatch": 0,
+    "latestOffset": 4,
+    "queryPlanning": 10,
+    "triggerExecution": 1071,
+    "walCommit": 45
+  }
+}
+
+============================================================
+MICRO-BATCH: 18
+============================================================
+Input records: 25
+Valid records: 25
+Invalid records: 0
+Predictions: 25
+Predicted occupied: 0
+Predicted empty: 25
+Batch accuracy: 100.00%
+Average event latency: 3099.89 ms
+
+Sample predictions:
++--------+-----+----------------+---------+----------+---------------------+
+|sequence|Light|CO2             |Occupancy|prediction|occupied_probability |
++--------+-----+----------------+---------+----------+---------------------+
+|272     |0.0  |527.5           |0        |0         |1.1861617509321996E-4|
+|273     |0.0  |526.0           |0        |0         |1.1861617509321996E-4|
+|274     |0.0  |526.333333333333|0        |0         |1.1861617509321996E-4|
+|275     |0.0  |528.0           |0        |0         |1.1861617509321996E-4|
+|276     |0.0  |524.0           |0        |0         |1.1861617509321996E-4|
++--------+-----+----------------+---------+----------+---------------------+
+only showing top 5 rows
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000018
+Processing time: 0.886 s
+SUCCESS: Batch 18 completed.
+
+STREAMING PROGRESS:
+{
+  "batch_id": 18,
+  "input_rows": 25,
+  "input_rows_per_second": 5.0,
+  "processed_rows_per_second": 25.100401606425702,
+  "duration_ms": {
+    "addBatch": 905,
+    "commitOffsets": 39,
+    "getBatch": 1,
+    "latestOffset": 4,
+    "queryPlanning": 8,
+    "triggerExecution": 996,
+    "walCommit": 38
+  }
+}
+
+============================================================
+MICRO-BATCH: 19
+============================================================
+Input records: 4
+Valid records: 4
+Invalid records: 0
+Predictions: 4
+Predicted occupied: 0
+Predicted empty: 4
+Batch accuracy: 100.00%
+Average event latency: 5500.72 ms
+
+Sample predictions:
++--------+-----+-----+---------+----------+---------------------+
+|sequence|Light|CO2  |Occupancy|prediction|occupied_probability |
++--------+-----+-----+---------+----------+---------------------+
+|297     |0.0  |521.0|0        |0         |1.1861617509321996E-4|
+|298     |0.0  |522.0|0        |0         |1.1861617509321996E-4|
+|299     |0.0  |520.0|0        |0         |1.1861617509321996E-4|
+|300     |0.0  |520.5|0        |0         |1.1861617509321996E-4|
++--------+-----+-----+---------+----------+---------------------+
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000019
+Processing time: 1.304 s
+SUCCESS: Batch 19 completed.
+
+STREAMING PROGRESS:
+{
+  "batch_id": 19,
+  "input_rows": 4,
+  "input_rows_per_second": 0.7993605115907275,
+  "processed_rows_per_second": 2.779708130646282,
+  "duration_ms": {
+    "addBatch": 1329,
+    "commitOffsets": 51,
+    "getBatch": 0,
+    "latestOffset": 6,
+    "queryPlanning": 10,
+    "triggerExecution": 1439,
+    "walCommit": 42
+  }
+}
