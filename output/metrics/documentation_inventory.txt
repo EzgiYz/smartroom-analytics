@@ -1,0 +1,404 @@
+==================================================
+ SMARTROOM ANALYTICS - DOCUMENTATION INVENTORY
+==================================================
+
+========== PROJECT FILES ==========
+.gitignore
+.streamlit/config.toml
+check-services.sh
+config/ivysettings.xml
+config/kafka.properties
+docs/screenshots/01_spark_jobs.png
+docs/screenshots/02_spark_stages.png
+docs/screenshots/03_streaming_query.png
+docs/screenshots/04_streaming_statistics.png
+docs/screenshots/05_dashboard_overview.png
+docs/screenshots/06_dashboard_sensors.png
+docs/screenshots/07_dashboard_model_performance.png
+docs/screenshots/08_dashboard_streaming_performance.png
+docs/screenshots/09_dashboard_event_explorer.png
+docs/screenshots/10_live_dashboard_overview.png
+docs/screenshots/11_live_sensor_transitions.png
+docs/screenshots/12_live_model_performance.png
+"docs/screenshots/Ekran g\303\266r\303\274nt\303\274s\303\274 2026-12-02 011017.png"
+"docs/screenshots/Ekran g\303\266r\303\274nt\303\274s\303\274 2026-12-02 011026.png"
+"docs/screenshots/Ekran g\303\266r\303\274nt\303\274s\303\274 2026-12-02 011839.png"
+"docs/screenshots/Ekran g\303\266r\303\274nt\303\274s\303\274 2026-12-02 011933.png"
+"docs/screenshots/Ekran g\303\266r\303\274nt\303\274s\303\274 2026-12-02 011957.png"
+"docs/screenshots/Ekran g\303\266r\303\274nt\303\274s\303\274 2026-12-02 012007.png"
+"docs/screenshots/Ekran g\303\266r\303\274nt\303\274s\303\274 2026-12-02 012023.png"
+models/best_model/metadata/._SUCCESS.crc
+models/best_model/metadata/.part-00000.crc
+models/best_model/metadata/_SUCCESS
+models/best_model/metadata/part-00000
+models/best_model/stages/0_Imputer_f71ba0bf5122/data/._SUCCESS.crc
+models/best_model/stages/0_Imputer_f71ba0bf5122/data/.part-00000-e0a8a4c3-1b3d-4237-b713-4417a49f86b9-c000.snappy.parquet.crc
+models/best_model/stages/0_Imputer_f71ba0bf5122/data/_SUCCESS
+models/best_model/stages/0_Imputer_f71ba0bf5122/data/part-00000-e0a8a4c3-1b3d-4237-b713-4417a49f86b9-c000.snappy.parquet
+models/best_model/stages/0_Imputer_f71ba0bf5122/metadata/._SUCCESS.crc
+models/best_model/stages/0_Imputer_f71ba0bf5122/metadata/.part-00000.crc
+models/best_model/stages/0_Imputer_f71ba0bf5122/metadata/_SUCCESS
+models/best_model/stages/0_Imputer_f71ba0bf5122/metadata/part-00000
+models/best_model/stages/1_VectorAssembler_7d7865c3c99e/metadata/._SUCCESS.crc
+models/best_model/stages/1_VectorAssembler_7d7865c3c99e/metadata/.part-00000.crc
+models/best_model/stages/1_VectorAssembler_7d7865c3c99e/metadata/_SUCCESS
+models/best_model/stages/1_VectorAssembler_7d7865c3c99e/metadata/part-00000
+models/best_model/stages/2_RandomForestClassifier_084e5e109742/data/._SUCCESS.crc
+models/best_model/stages/2_RandomForestClassifier_084e5e109742/data/.part-00000-6fda847a-2eb8-458b-9819-bf1f2a0df546-c000.snappy.parquet.crc
+models/best_model/stages/2_RandomForestClassifier_084e5e109742/data/_SUCCESS
+models/best_model/stages/2_RandomForestClassifier_084e5e109742/data/part-00000-6fda847a-2eb8-458b-9819-bf1f2a0df546-c000.snappy.parquet
+models/best_model/stages/2_RandomForestClassifier_084e5e109742/metadata/._SUCCESS.crc
+models/best_model/stages/2_RandomForestClassifier_084e5e109742/metadata/.part-00000.crc
+models/best_model/stages/2_RandomForestClassifier_084e5e109742/metadata/_SUCCESS
+models/best_model/stages/2_RandomForestClassifier_084e5e109742/metadata/part-00000
+models/best_model/stages/2_RandomForestClassifier_084e5e109742/treesMetadata/._SUCCESS.crc
+models/best_model/stages/2_RandomForestClassifier_084e5e109742/treesMetadata/.part-00000-7d04ff25-e4e9-49f4-8a53-629dbafc0cb9-c000.snappy.parquet.crc
+models/best_model/stages/2_RandomForestClassifier_084e5e109742/treesMetadata/_SUCCESS
+models/best_model/stages/2_RandomForestClassifier_084e5e109742/treesMetadata/part-00000-7d04ff25-e4e9-49f4-8a53-629dbafc0cb9-c000.snappy.parquet
+models/logistic_regression/metadata/._SUCCESS.crc
+models/logistic_regression/metadata/.part-00000.crc
+models/logistic_regression/metadata/_SUCCESS
+models/logistic_regression/metadata/part-00000
+models/logistic_regression/stages/0_Imputer_2bb09aac608f/data/._SUCCESS.crc
+models/logistic_regression/stages/0_Imputer_2bb09aac608f/data/.part-00000-d8013153-8bb8-4cf5-adae-742d38f00959-c000.snappy.parquet.crc
+models/logistic_regression/stages/0_Imputer_2bb09aac608f/data/_SUCCESS
+models/logistic_regression/stages/0_Imputer_2bb09aac608f/data/part-00000-d8013153-8bb8-4cf5-adae-742d38f00959-c000.snappy.parquet
+models/logistic_regression/stages/0_Imputer_2bb09aac608f/metadata/._SUCCESS.crc
+models/logistic_regression/stages/0_Imputer_2bb09aac608f/metadata/.part-00000.crc
+models/logistic_regression/stages/0_Imputer_2bb09aac608f/metadata/_SUCCESS
+models/logistic_regression/stages/0_Imputer_2bb09aac608f/metadata/part-00000
+models/logistic_regression/stages/1_VectorAssembler_e421818c338d/metadata/._SUCCESS.crc
+models/logistic_regression/stages/1_VectorAssembler_e421818c338d/metadata/.part-00000.crc
+models/logistic_regression/stages/1_VectorAssembler_e421818c338d/metadata/_SUCCESS
+models/logistic_regression/stages/1_VectorAssembler_e421818c338d/metadata/part-00000
+models/logistic_regression/stages/2_StandardScaler_18e9f4493ec0/data/._SUCCESS.crc
+models/logistic_regression/stages/2_StandardScaler_18e9f4493ec0/data/.part-00000-7d9a983d-bbd7-49f9-be1b-315a0477cb2f-c000.snappy.parquet.crc
+models/logistic_regression/stages/2_StandardScaler_18e9f4493ec0/data/_SUCCESS
+models/logistic_regression/stages/2_StandardScaler_18e9f4493ec0/data/part-00000-7d9a983d-bbd7-49f9-be1b-315a0477cb2f-c000.snappy.parquet
+models/logistic_regression/stages/2_StandardScaler_18e9f4493ec0/metadata/._SUCCESS.crc
+models/logistic_regression/stages/2_StandardScaler_18e9f4493ec0/metadata/.part-00000.crc
+models/logistic_regression/stages/2_StandardScaler_18e9f4493ec0/metadata/_SUCCESS
+models/logistic_regression/stages/2_StandardScaler_18e9f4493ec0/metadata/part-00000
+models/logistic_regression/stages/3_LogisticRegression_82cf86cf051b/data/._SUCCESS.crc
+models/logistic_regression/stages/3_LogisticRegression_82cf86cf051b/data/.part-00000-fd7069a6-1122-4580-a5e8-fa1ae8ed23ef-c000.snappy.parquet.crc
+models/logistic_regression/stages/3_LogisticRegression_82cf86cf051b/data/_SUCCESS
+models/logistic_regression/stages/3_LogisticRegression_82cf86cf051b/data/part-00000-fd7069a6-1122-4580-a5e8-fa1ae8ed23ef-c000.snappy.parquet
+models/logistic_regression/stages/3_LogisticRegression_82cf86cf051b/metadata/._SUCCESS.crc
+models/logistic_regression/stages/3_LogisticRegression_82cf86cf051b/metadata/.part-00000.crc
+models/logistic_regression/stages/3_LogisticRegression_82cf86cf051b/metadata/_SUCCESS
+models/logistic_regression/stages/3_LogisticRegression_82cf86cf051b/metadata/part-00000
+models/random_forest/metadata/._SUCCESS.crc
+models/random_forest/metadata/.part-00000.crc
+models/random_forest/metadata/_SUCCESS
+models/random_forest/metadata/part-00000
+models/random_forest/stages/0_Imputer_f71ba0bf5122/data/._SUCCESS.crc
+models/random_forest/stages/0_Imputer_f71ba0bf5122/data/.part-00000-b86bf40c-6030-4d4a-9f1a-590d7583860e-c000.snappy.parquet.crc
+models/random_forest/stages/0_Imputer_f71ba0bf5122/data/_SUCCESS
+models/random_forest/stages/0_Imputer_f71ba0bf5122/data/part-00000-b86bf40c-6030-4d4a-9f1a-590d7583860e-c000.snappy.parquet
+models/random_forest/stages/0_Imputer_f71ba0bf5122/metadata/._SUCCESS.crc
+models/random_forest/stages/0_Imputer_f71ba0bf5122/metadata/.part-00000.crc
+models/random_forest/stages/0_Imputer_f71ba0bf5122/metadata/_SUCCESS
+models/random_forest/stages/0_Imputer_f71ba0bf5122/metadata/part-00000
+models/random_forest/stages/1_VectorAssembler_7d7865c3c99e/metadata/._SUCCESS.crc
+models/random_forest/stages/1_VectorAssembler_7d7865c3c99e/metadata/.part-00000.crc
+models/random_forest/stages/1_VectorAssembler_7d7865c3c99e/metadata/_SUCCESS
+models/random_forest/stages/1_VectorAssembler_7d7865c3c99e/metadata/part-00000
+models/random_forest/stages/2_RandomForestClassifier_084e5e109742/data/._SUCCESS.crc
+models/random_forest/stages/2_RandomForestClassifier_084e5e109742/data/.part-00000-8fdc1a62-9558-408b-b55a-4dd175fdccbf-c000.snappy.parquet.crc
+models/random_forest/stages/2_RandomForestClassifier_084e5e109742/data/_SUCCESS
+models/random_forest/stages/2_RandomForestClassifier_084e5e109742/data/part-00000-8fdc1a62-9558-408b-b55a-4dd175fdccbf-c000.snappy.parquet
+models/random_forest/stages/2_RandomForestClassifier_084e5e109742/metadata/._SUCCESS.crc
+models/random_forest/stages/2_RandomForestClassifier_084e5e109742/metadata/.part-00000.crc
+models/random_forest/stages/2_RandomForestClassifier_084e5e109742/metadata/_SUCCESS
+models/random_forest/stages/2_RandomForestClassifier_084e5e109742/metadata/part-00000
+models/random_forest/stages/2_RandomForestClassifier_084e5e109742/treesMetadata/._SUCCESS.crc
+models/random_forest/stages/2_RandomForestClassifier_084e5e109742/treesMetadata/.part-00000-f00132eb-6618-43b1-96fb-0dda3b9ff8ca-c000.snappy.parquet.crc
+models/random_forest/stages/2_RandomForestClassifier_084e5e109742/treesMetadata/_SUCCESS
+models/random_forest/stages/2_RandomForestClassifier_084e5e109742/treesMetadata/part-00000-f00132eb-6618-43b1-96fb-0dda3b9ff8ca-c000.snappy.parquet
+output/eda/01_class_distribution.png
+output/eda/02_feature_distributions.png
+output/eda/03_correlation_matrix.png
+output/eda/04_feature_boxplots.png
+output/eda/05_sensor_time_series.png
+output/eda/06_light_co2_scatter.png
+output/eda/class_statistics.csv
+output/eda/correlation_matrix.csv
+output/eda/outlier_analysis.csv
+output/evaluation/01_confusion_matrix.png
+output/evaluation/02_roc_curve.png
+output/evaluation/03_precision_recall_curve.png
+output/evaluation/04_model_comparison.png
+output/evaluation/05_feature_importance.png
+output/evaluation/06_predictions_over_time.png
+output/evaluation/classification_report.txt
+output/evaluation/incorrect_predictions.csv
+output/evaluation/test_predictions.csv
+output/metrics/checkpoint_recovery_report.txt
+output/metrics/checkpoint_validation.txt
+output/metrics/dashboard_live_metrics.txt
+output/metrics/dashboard_live_producer.txt
+output/metrics/dashboard_live_validation.txt
+output/metrics/data_preparation_report.txt
+output/metrics/dataset_metadata.json
+output/metrics/dataset_validation.txt
+output/metrics/eda_report.txt
+output/metrics/evaluation_report.txt
+output/metrics/final_storage_validation.txt
+output/metrics/full_dataset_producer.txt
+output/metrics/full_dataset_validation.txt
+output/metrics/full_performance_metrics.json
+output/metrics/full_performance_report.txt
+output/metrics/full_restart_validation.txt
+output/metrics/full_system_restart_test.txt
+output/metrics/invalid_message_producer.txt
+output/metrics/invalid_message_validation.txt
+output/metrics/live_producer_test.txt
+output/metrics/performance_environment.txt
+output/metrics/producer_received_events.jsonl
+output/metrics/producer_test_report.txt
+output/metrics/producer_validation.txt
+output/metrics/recovery_duplicate_check.txt
+output/metrics/recovery_producer_test.txt
+output/metrics/resource_usage.csv
+output/metrics/retention_validation.txt
+output/metrics/service_duplicate_start_test.txt
+output/metrics/service_restart_validation.txt
+output/metrics/service_shutdown_test.txt
+output/metrics/service_startup_test.txt
+output/metrics/spark_kafka_test.txt
+output/metrics/storage_validation.txt
+output/metrics/streaming_batches.jsonl
+output/metrics/streaming_test_report.txt
+output/metrics/test_metrics.json
+output/metrics/training_metrics.json
+output/metrics/training_report.txt
+output/performance/01_full_confusion_matrix.png
+output/performance/02_full_roc_curve.png
+output/performance/03_precision_recall_curve.png
+output/performance/04_model_performance_comparison.png
+output/performance/05_latency_distribution.png
+output/performance/06_batch_processing_duration.png
+output/performance/07_streaming_throughput.png
+output/performance/08_cpu_usage.png
+output/performance/09_memory_usage.png
+output/performance/10_service_memory.png
+output/performance/11_full_occupancy_timeline.png
+output/performance/full_run_batch_metrics.csv
+output/performance/misclassified_events.csv
+output/performance/model_comparison.csv
+requirements.txt
+scripts/env.sh
+scripts/init_kafka.sh
+scripts/monitor_resources.py
+scripts/service_manager.py
+scripts/start_dashboard.sh
+scripts/start_kafka.sh
+scripts/start_streaming.sh
+src/analyze_performance.py
+src/dashboard.py
+src/dashboard_data.py
+src/data_analysis.py
+src/evaluate_model.py
+src/evaluation_utils.py
+src/prepare_data.py
+src/producer.py
+src/spark_utils.py
+src/streaming_consumer.py
+src/streaming_schema.py
+src/train_model.py
+start-all.sh
+stop-all.sh
+tests/test_dataset.py
+tests/test_environment.py
+tests/test_invalid_messages.py
+tests/test_producer.py
+tests/test_spark.py
+tests/test_spark_kafka.py
+tests/test_storage.py
+
+========== SOURCE CODE ==========
+   791 src/analyze_performance.py
+  1069 src/dashboard.py
+   143 src/dashboard_data.py
+   360 src/data_analysis.py
+   666 src/evaluate_model.py
+    97 src/evaluation_utils.py
+   246 src/prepare_data.py
+   315 src/producer.py
+    68 src/spark_utils.py
+   642 src/streaming_consumer.py
+    28 src/streaming_schema.py
+   437 src/train_model.py
+  4862 total
+
+========== TEST FILES ==========
+  105 tests/test_dataset.py
+   31 tests/test_environment.py
+   73 tests/test_invalid_messages.py
+  105 tests/test_producer.py
+   49 tests/test_spark.py
+   93 tests/test_spark_kafka.py
+  388 tests/test_storage.py
+  844 total
+
+========== SERVICE SCRIPTS ==========
+total 44K
+drwxr-xr-x 2 ezgi ezgi 4.0K Dec  2 01:33 __pycache__
+-rw-r--r-- 1 ezgi ezgi  610 Nov 30 02:43 env.sh
+-rwxr-xr-x 1 ezgi ezgi  710 Nov 30 02:44 init_kafka.sh
+-rw-r--r-- 1 ezgi ezgi 4.5K Dec  2 01:33 monitor_resources.py
+-rw-r--r-- 1 ezgi ezgi 9.5K Dec  2 01:25 service_manager.py
+-rwxr-xr-x 1 ezgi ezgi  223 Dec  2 00:58 start_dashboard.sh
+-rwxr-xr-x 1 ezgi ezgi  717 Nov 30 02:44 start_kafka.sh
+-rwxr-xr-x 1 ezgi ezgi  523 Dec  2 00:19 start_streaming.sh
+
+========== EDA CHARTS ==========
+total 1.5M
+-rw-r--r-- 1 ezgi ezgi  61K Nov 30 02:04 01_class_distribution.png
+-rw-r--r-- 1 ezgi ezgi 276K Nov 30 02:04 02_feature_distributions.png
+-rw-r--r-- 1 ezgi ezgi 148K Nov 30 02:04 03_correlation_matrix.png
+-rw-r--r-- 1 ezgi ezgi 247K Nov 30 02:04 04_feature_boxplots.png
+-rw-r--r-- 1 ezgi ezgi 408K Nov 30 02:04 05_sensor_time_series.png
+-rw-r--r-- 1 ezgi ezgi 339K Nov 30 02:04 06_light_co2_scatter.png
+-rw-r--r-- 1 ezgi ezgi  733 Nov 30 02:04 class_statistics.csv
+-rw-r--r-- 1 ezgi ezgi  721 Nov 30 02:04 correlation_matrix.csv
+-rw-r--r-- 1 ezgi ezgi  353 Nov 30 02:04 outlier_analysis.csv
+
+========== PERFORMANCE CHARTS ==========
+total 1.8M
+-rw-r--r-- 1 ezgi ezgi 112K Dec  2 01:51 01_full_confusion_matrix.png
+-rw-r--r-- 1 ezgi ezgi 137K Dec  2 01:51 02_full_roc_curve.png
+-rw-r--r-- 1 ezgi ezgi  95K Dec  2 01:51 03_precision_recall_curve.png
+-rw-r--r-- 1 ezgi ezgi 142K Dec  2 01:51 04_model_performance_comparison.png
+-rw-r--r-- 1 ezgi ezgi 109K Dec  2 01:51 05_latency_distribution.png
+-rw-r--r-- 1 ezgi ezgi 133K Dec  2 01:51 06_batch_processing_duration.png
+-rw-r--r-- 1 ezgi ezgi 311K Dec  2 01:51 07_streaming_throughput.png
+-rw-r--r-- 1 ezgi ezgi 234K Dec  2 01:51 08_cpu_usage.png
+-rw-r--r-- 1 ezgi ezgi 103K Dec  2 01:51 09_memory_usage.png
+-rw-r--r-- 1 ezgi ezgi 168K Dec  2 01:51 10_service_memory.png
+-rw-r--r-- 1 ezgi ezgi  94K Dec  2 01:51 11_full_occupancy_timeline.png
+-rw-r--r-- 1 ezgi ezgi  13K Dec  2 01:51 full_run_batch_metrics.csv
+-rw-r--r-- 1 ezgi ezgi 139K Dec  2 01:51 misclassified_events.csv
+-rw-r--r-- 1 ezgi ezgi  491 Dec  2 01:51 model_comparison.csv
+
+========== ALL METRICS ==========
+total 1.4M
+-rw-r--r-- 1 ezgi ezgi  54K Dec  2 01:08 checkpoint_recovery_report.txt
+-rw-r--r-- 1 ezgi ezgi 1.3K Dec  2 00:54 checkpoint_validation.txt
+-rw-r--r-- 1 ezgi ezgi  935 Dec  2 01:09 dashboard_live_metrics.txt
+-rw-r--r-- 1 ezgi ezgi  29K Dec  2 01:08 dashboard_live_producer.txt
+-rw-r--r-- 1 ezgi ezgi 1.8K Dec  2 01:09 dashboard_live_validation.txt
+-rw-r--r-- 1 ezgi ezgi 1.1K Nov 30 02:07 data_preparation_report.txt
+-rw-r--r-- 1 ezgi ezgi 1.4K Nov 30 02:07 dataset_metadata.json
+-rw-r--r-- 1 ezgi ezgi 3.3K Nov 29 21:29 dataset_validation.txt
+-rw-r--r-- 1 ezgi ezgi  16K Dec  2 01:57 documentation_inventory.txt
+-rw-r--r-- 1 ezgi ezgi 1.2K Nov 30 02:04 eda_report.txt
+-rw-r--r-- 1 ezgi ezgi 2.4K Nov 30 02:31 evaluation_report.txt
+-rw-r--r-- 1 ezgi ezgi 5.7K Dec  2 01:54 final_storage_validation.txt
+-rw-r--r-- 1 ezgi ezgi 900K Dec  2 01:43 full_dataset_producer.txt
+-rw-r--r-- 1 ezgi ezgi 5.7K Dec  2 01:49 full_dataset_validation.txt
+-rw-r--r-- 1 ezgi ezgi 6.8K Dec  2 01:51 full_performance_metrics.json
+-rw-r--r-- 1 ezgi ezgi 6.4K Dec  2 01:51 full_performance_report.txt
+-rw-r--r-- 1 ezgi ezgi 1.8K Dec  2 01:30 full_restart_validation.txt
+-rw-r--r-- 1 ezgi ezgi  850 Dec  2 01:30 full_system_restart_test.txt
+-rw-r--r-- 1 ezgi ezgi  393 Dec  2 01:54 invalid_message_producer.txt
+-rw-r--r-- 1 ezgi ezgi  451 Dec  2 01:54 invalid_message_validation.txt
+-rw-r--r-- 1 ezgi ezgi 2.8K Dec  2 00:20 live_producer_test.txt
+-rw-r--r-- 1 ezgi ezgi 1.5K Dec  2 01:32 performance_environment.txt
+-rw-r--r-- 1 ezgi ezgi 1.8K Nov 30 02:54 producer_received_events.jsonl
+-rw-r--r-- 1 ezgi ezgi 1.3K Nov 30 02:54 producer_test_report.txt
+-rw-r--r-- 1 ezgi ezgi  618 Nov 30 02:54 producer_validation.txt
+-rw-r--r-- 1 ezgi ezgi 1.2K Dec  2 00:53 recovery_duplicate_check.txt
+-rw-r--r-- 1 ezgi ezgi 1.8K Dec  2 00:54 recovery_producer_test.txt
+-rw-r--r-- 1 ezgi ezgi  62K Dec  2 01:48 resource_usage.csv
+-rw-r--r-- 1 ezgi ezgi 1.9K Dec  2 01:32 retention_validation.txt
+-rw-r--r-- 1 ezgi ezgi  813 Dec  2 01:29 service_duplicate_start_test.txt
+-rw-r--r-- 1 ezgi ezgi 1.8K Dec  2 01:28 service_restart_validation.txt
+-rw-r--r-- 1 ezgi ezgi  226 Dec  2 01:29 service_shutdown_test.txt
+-rw-r--r-- 1 ezgi ezgi  846 Dec  2 01:26 service_startup_test.txt
+-rw-r--r-- 1 ezgi ezgi  35K Dec  2 00:17 spark_kafka_test.txt
+-rw-r--r-- 1 ezgi ezgi 1.2K Dec  2 00:48 storage_validation.txt
+-rw-r--r-- 1 ezgi ezgi  53K Dec  2 01:54 streaming_batches.jsonl
+-rw-r--r-- 1 ezgi ezgi  35K Dec  2 00:21 streaming_test_report.txt
+-rw-r--r-- 1 ezgi ezgi  645 Nov 30 02:31 test_metrics.json
+-rw-r--r-- 1 ezgi ezgi 1.8K Nov 30 02:23 training_metrics.json
+-rw-r--r-- 1 ezgi ezgi 4.4K Nov 30 02:23 training_report.txt
+
+========== SCREENSHOTS ==========
+total 2.4M
+-rw-r--r-- 1 ezgi ezgi 160K Dec  2 00:35 01_spark_jobs.png
+-rw-r--r-- 1 ezgi ezgi 167K Dec  2 00:36 02_spark_stages.png
+-rw-r--r-- 1 ezgi ezgi  93K Dec  2 00:37 03_streaming_query.png
+-rw-r--r-- 1 ezgi ezgi  61K Dec  2 00:40 04_streaming_statistics.png
+-rw-r--r-- 1 ezgi ezgi 106K Dec  2 00:59 05_dashboard_overview.png
+-rw-r--r-- 1 ezgi ezgi 113K Dec  2 01:00 06_dashboard_sensors.png
+-rw-r--r-- 1 ezgi ezgi 101K Dec  2 01:00 07_dashboard_model_performance.png
+-rw-r--r-- 1 ezgi ezgi 102K Dec  2 01:00 08_dashboard_streaming_performance.png
+-rw-r--r-- 1 ezgi ezgi 164K Dec  2 01:00 09_dashboard_event_explorer.png
+-rw-r--r-- 1 ezgi ezgi 114K Dec  2 01:09 10_live_dashboard_overview.png
+-rw-r--r-- 1 ezgi ezgi 125K Dec  2 01:10 11_live_sensor_transitions.png
+-rw-r--r-- 1 ezgi ezgi  95K Dec  2 01:10 12_live_model_performance.png
+-rw-r--r-- 1 ezgi ezgi 115K Dec  2 01:10 Ekran görüntüsü 2026-12-02 011017.png
+-rw-r--r-- 1 ezgi ezgi 172K Dec  2 01:10 Ekran görüntüsü 2026-12-02 011026.png
+-rw-r--r-- 1 ezgi ezgi 112K Dec  2 01:18 Ekran görüntüsü 2026-12-02 011839.png
+-rw-r--r-- 1 ezgi ezgi 134K Dec  2 01:19 Ekran görüntüsü 2026-12-02 011933.png
+-rw-r--r-- 1 ezgi ezgi  84K Dec  2 01:19 Ekran görüntüsü 2026-12-02 011957.png
+-rw-r--r-- 1 ezgi ezgi 132K Dec  2 01:20 Ekran görüntüsü 2026-12-02 012007.png
+-rw-r--r-- 1 ezgi ezgi 249K Dec  2 01:20 Ekran görüntüsü 2026-12-02 012023.png
+
+========== ROOT DIRECTORY ==========
+total 84K
+drwxr-xr-x 16 ezgi ezgi 4.0K Dec  2 01:25 .
+drwxr-xr-x  3 ezgi ezgi 4.0K Nov 29 20:33 ..
+drwxr-xr-x  8 ezgi ezgi 4.0K Dec  2 01:57 .git
+-rw-r--r--  1 ezgi ezgi  407 Nov 30 02:18 .gitignore
+drwxr-xr-x  2 ezgi ezgi 4.0K Dec  2 00:57 .streamlit
+drwxr-xr-x  7 ezgi ezgi 4.0K Nov 29 21:07 .venv
+-rwxr-xr-x  1 ezgi ezgi  177 Dec  2 01:25 check-services.sh
+drwxr-xr-x  3 ezgi ezgi 4.0K Dec  2 00:20 checkpoints
+drwxr-xr-x  2 ezgi ezgi 4.0K Dec  2 00:05 config
+drwxr-xr-x  4 ezgi ezgi 4.0K Nov 29 20:33 data
+drwxr-xr-x  4 ezgi ezgi 4.0K Nov 29 20:33 docs
+drwxr-xr-x  5 ezgi ezgi 4.0K Nov 30 02:23 models
+drwxr-xr-x  2 ezgi ezgi 4.0K Nov 29 20:33 notebooks
+drwxr-xr-x  7 ezgi ezgi 4.0K Dec  2 01:51 output
+-rw-r--r--  1 ezgi ezgi  167 Nov 29 20:53 requirements.txt
+drwxr-xr-x  7 ezgi ezgi 4.0K Dec  2 01:25 runtime
+drwxr-xr-x  3 ezgi ezgi 4.0K Dec  2 01:33 scripts
+drwxr-xr-x  3 ezgi ezgi 4.0K Dec  2 01:51 src
+-rwxr-xr-x  1 ezgi ezgi  176 Dec  2 01:25 start-all.sh
+-rwxr-xr-x  1 ezgi ezgi  175 Dec  2 01:25 stop-all.sh
+drwxr-xr-x  3 ezgi ezgi 4.0K Dec  2 01:53 tests
+
+========== REQUIREMENTS ==========
+pyspark==3.5.7
+numpy==1.26.4
+pandas==2.2.3
+kafka-python==2.2.15
+streamlit==1.45.1
+plotly==6.1.2
+pyarrow==19.0.1
+scikit-learn==1.6.1
+matplotlib==3.10.3
+seaborn==0.13.2
+
+========== README ==========
+cat: README.md: No such file or directory
+
+========== COMMIT HISTORY ==========
+ab04188 | 2026-11-29 21:12:55 +0300 | Initialize project structure and validate development environment
+4e4198b | 2026-11-29 21:36:42 +0300 | Add dataset validation and data quality analysis
+c9b28d1 | 2026-11-30 02:06:27 +0300 | Implement exploratory data analysis and sensor visualizations
+06ea1dd | 2026-11-30 02:19:00 +0300 | Implement chronological dataset splitting and data preparation
+69f3ff3 | 2026-11-30 02:26:57 +0300 | Implement Spark MLlib pipelines and train classification models
+62b2c66 | 2026-11-30 02:38:47 +0300 | Evaluate final Random Forest model on independent test dataset
+2954526 | 2026-11-30 02:48:53 +0300 | Configure isolated Kafka KRaft broker and streaming topics
+3cfab6f | 2026-11-30 13:03:46 +0300 | Implement Kafka sensor producer and validate streamed events
+5ff34c2 | 2026-12-02 00:18:08 +0300 | Configure Maven resolver and validate Spark Kafka integration
+59c9c78 | 2026-12-02 00:55:26 +0300 | Implement Spark streaming inference and validate checkpoint recovery
+982343f | 2026-12-02 01:24:06 +0300 | Implement live analytics dashboard and validate end-to-end streaming
+4bfc2ec | 2026-12-02 01:31:10 +0300 | Implement automated service management and validate system lifecycle
+57b5510 | 2026-12-02 01:56:47 +0300 | Complete full dataset performance analysis and system reliability testing
+
+========== GIT STATUS ==========
+?? output/metrics/documentation_inventory.txt

@@ -1,0 +1,293 @@
+========== GITIGNORE ==========
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Spark generated files
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Kafka runtime data
+runtime/
+
+# Streaming generated files
+checkpoints/
+output/predictions/
+
+# Raw dataset
+data/raw/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Generated datasets
+/data/processed/
+
+========== ENVIRONMENT CONFIG ==========
+#!/usr/bin/env bash
+
+export PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+export KAFKA_HOME="${KAFKA_HOME:-$HOME/big-data-project3/kafka}"
+
+export JAVA_HOME="${JAVA_HOME:-/usr/lib/jvm/java-17-openjdk-amd64}"
+
+export KAFKA_BOOTSTRAP_SERVERS="127.0.0.1:19092"
+
+export KAFKA_TOPIC="smartroom-sensor-events"
+
+export KAFKA_TEST_TOPIC="smartroom-test-events"
+
+export KAFKA_HEAP_OPTS="-Xms256m -Xmx512m"
+
+export LOG_DIR="$PROJECT_ROOT/runtime/kafka-logs"
+
+export PYSPARK_PYTHON="$PROJECT_ROOT/.venv/bin/python"
+
+export SPARK_LOCAL_IP="127.0.0.1"
+
+export PATH="$JAVA_HOME/bin:$KAFKA_HOME/bin:$PATH"
+
+========== KAFKA INITIALIZATION ==========
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+source "$(dirname "${BASH_SOURCE[0]}")/env.sh"
+
+cd "$PROJECT_ROOT"
+
+mkdir -p runtime/kafka-data
+mkdir -p runtime/kafka-logs
+
+echo "========================================"
+echo " SMARTROOM - KAFKA INITIALIZATION"
+echo "========================================"
+
+if [ -f runtime/kafka-data/meta.properties ]; then
+
+    echo "Kafka storage already initialized."
+    echo "Skipping format operation."
+
+    exit 0
+
+fi
+
+CLUSTER_ID="$("$KAFKA_HOME/bin/kafka-storage.sh" random-uuid)"
+
+echo "Cluster ID: $CLUSTER_ID"
+
+"$KAFKA_HOME/bin/kafka-storage.sh" format \
+    -t "$CLUSTER_ID" \
+    -c "$PROJECT_ROOT/config/kafka.properties"
+
+echo "SUCCESS: Kafka storage initialized."
+
+========== KAFKA CONFIGURATION ==========
+# SmartRoom Analytics - Kafka Configuration
+
+# KRaft configuration
+process.roles=broker,controller
+node.id=1
+
+controller.quorum.voters=1@127.0.0.1:19093
+
+# Network configuration
+listeners=PLAINTEXT://127.0.0.1:19092,CONTROLLER://127.0.0.1:19093
+advertised.listeners=PLAINTEXT://127.0.0.1:19092
+
+inter.broker.listener.name=PLAINTEXT
+controller.listener.names=CONTROLLER
+
+listener.security.protocol.map=CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+
+# Storage configuration
+log.dirs=runtime/kafka-data
+
+# Topic configuration
+num.partitions=3
+default.replication.factor=1
+auto.create.topics.enable=false
+
+# Single broker configuration
+offsets.topic.replication.factor=1
+transaction.state.log.replication.factor=1
+transaction.state.log.min.isr=1
+min.insync.replicas=1
+
+# Retention configuration
+log.retention.hours=24
+log.segment.bytes=104857600
+
+# Performance configuration
+num.network.threads=3
+num.io.threads=4
+group.initial.rebalance.delay.ms=0
+
+========== IVY CONFIGURATION ==========
+<?xml version="1.0" encoding="UTF-8"?>
+<ivysettings>
+    <settings defaultResolver="maven-central"/>
+
+    <resolvers>
+        <ibiblio
+            name="maven-central"
+            root="https://repo.maven.apache.org/maven2/"
+            m2compatible="true"
+        />
+    </resolvers>
+</ivysettings>
+
+========== DATA DIRECTORY ==========
+data/raw/occupancy-detection.zip
+data/raw/datatest.txt
+data/raw/datatraining.txt
+data/raw/datatest2.txt
+data/processed/test.csv
+data/processed/streaming.csv
+data/processed/train.csv
+data/processed/historical.csv
+data/processed/validation.csv
+
+========== DATASET METADATA ==========
+{
+    "total_records": 20560,
+    "features": [
+        "Temperature",
+        "Humidity",
+        "Light",
+        "CO2",
+        "HumidityRatio"
+    ],
+    "target": "Occupancy",
+    "split_strategy": "chronological",
+    "train_ratio": 0.8,
+    "datasets": [
+        {
+            "name": "train",
+            "records": 6514,
+            "empty": 5373,
+            "occupied": 1141,
+            "occupied_percentage": 17.5161,
+            "start_date": "2015-02-04 17:51:00",
+            "end_date": "2015-02-09 06:23:59"
+        },
+        {
+            "name": "validation",
+            "records": 1629,
+            "empty": 1041,
+            "occupied": 588,
+            "occupied_percentage": 36.0958,
+            "start_date": "2015-02-09 06:24:59",
+            "end_date": "2015-02-10 09:33:00"
+        },
+        {
+            "name": "test",
+            "records": 2665,
+            "empty": 1693,
+            "occupied": 972,
+            "occupied_percentage": 36.4728,
+            "start_date": "2015-02-02 14:19:00",
+            "end_date": "2015-02-04 10:43:00"
+        },
+        {
+            "name": "streaming",
+            "records": 9752,
+            "empty": 7703,
+            "occupied": 2049,
+            "occupied_percentage": 21.0111,
+            "start_date": "2015-02-11 14:48:00",
+            "end_date": "2015-02-18 09:19:00"
+        }
+    ]
+}
+========== TRAINING METRICS ==========
+{
+    "spark_version": "3.5.7",
+    "features": [
+        "Temperature",
+        "Humidity",
+        "Light",
+        "CO2",
+        "HumidityRatio"
+    ],
+    "target": "Occupancy",
+    "train_records": 6514,
+    "validation_records": 1629,
+    "final_training_records": 8143,
+    "selection_criterion": "occupied_f1_then_roc_auc",
+    "candidate_results": {
+        "logistic_regression": {
+            "records": 1629,
+            "accuracy": 0.9275629220380601,
+            "precision": 0.9094076655052264,
+            "recall": 0.8877551020408163,
+            "f1": 0.8984509466437177,
+            "roc_auc": 0.9878828572735531,
+            "confusion_matrix": {
+                "TN": 989,
+                "FP": 52,
+                "FN": 66,
+                "TP": 522
+            },
+            "training_seconds": 2.948
+        },
+        "random_forest": {
+            "records": 1629,
+            "accuracy": 0.9938612645794966,
+            "precision": 0.9898305084745763,
+            "recall": 0.9931972789115646,
+            "f1": 0.9915110356536503,
+            "roc_auc": 0.9992460480830181,
+            "confusion_matrix": {
+                "TN": 1035,
+                "FP": 6,
+                "FN": 4,
+                "TP": 584
+            },
+            "training_seconds": 1.464
+        }
+    },
+    "selected_model": "random_forest",
+    "model_path": "models/best_model",
+    "final_training_seconds": 1.134,
+    "feature_analysis": {
+        "type": "feature_importance",
+        "values": {
+            "Temperature": 0.06812726524901573,
+            "Humidity": 0.020885573243683574,
+            "Light": 0.6462645989929304,
+            "CO2": 0.2531046067391075,
+            "HumidityRatio": 0.01161795577526278
+        }
+    },
+    "test_evaluated": false
+}
+========== DOCUMENTATION DIRECTORY ==========
+docs
+docs/diagrams
+docs/screenshots
+
+========== JAVA VERSION ==========
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment (build 17.0.21.1+2-1-24.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 17.0.21.1+2-1-24.04.1-Ubuntu, mixed mode, sharing)
+
+========== REMOTE REPOSITORY ==========
+origin	https://github.com/EzgiYz/smartroom-analytics.git (fetch)
+origin	https://github.com/EzgiYz/smartroom-analytics.git (push)
