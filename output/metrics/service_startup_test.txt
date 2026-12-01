@@ -1,0 +1,23 @@
+[START] kafka
+[OK] kafka: PID 7998 | port 19092
+[START] spark
+[OK] spark: PID 8918 | port 4040
+[START] spark-ui
+[OK] spark-ui: PID 9350 | port 14040
+[START] dashboard
+[OK] dashboard: PID 9352 | port 8501
+
+=================================================================
+SMARTROOM ANALYTICS - SERVICE STATUS
+=================================================================
+kafka           RUNNING      PID=  7998 PORT=19092
+spark           RUNNING      PID=  8918 PORT=4040
+spark-ui        RUNNING      PID=  9350 PORT=14040
+dashboard       RUNNING      PID=  9352 PORT=8501
+=================================================================
+
+Dashboard: http://172.27.97.136:8501
+Spark UI:  http://172.27.97.136:14040/jobs/
+Logs:      /home/ezgi/projects/smartroom-analytics/runtime/service-manager/logs
+
+SUCCESS: All SmartRoom services started.

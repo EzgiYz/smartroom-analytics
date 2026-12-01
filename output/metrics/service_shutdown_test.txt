@@ -1,0 +1,10 @@
+[STOP] dashboard: PID 9352
+[OK] dashboard: stopped
+[STOP] spark-ui: PID 9350
+[OK] spark-ui: stopped
+[STOP] spark: PID 8918
+[OK] spark: stopped
+[STOP] kafka: PID 7998
+[OK] kafka: stopped
+
+SUCCESS: All managed services stopped.
