@@ -1,0 +1,44 @@
+==================================================
+ SMARTROOM - PERFORMANCE TEST ENVIRONMENT
+==================================================
+Wed Dec  2 01:32:06 +03 2026
+
+========== CPU ==========
+16
+Architecture:                            x86_64
+CPU(s):                                  16
+Model name:                              AMD Ryzen 7 7840HS w/ Radeon 780M Graphics
+
+========== MEMORY ==========
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       2.1Gi       4.6Gi       4.2Mi       846Mi       5.3Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+========== DISK ==========
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G   17G  940G   2% /
+
+========== STORAGE ==========
+432K	output/predictions/
+356K	checkpoints/streaming/
+1.9M	runtime/kafka-data/
+
+========== SERVICES ==========
+=================================================================
+SMARTROOM ANALYTICS - SERVICE STATUS
+=================================================================
+kafka           RUNNING      PID= 11597 PORT=19092
+spark           RUNNING      PID= 12515 PORT=4040
+spark-ui        RUNNING      PID= 12954 PORT=14040
+dashboard       RUNNING      PID= 12961 PORT=8501
+=================================================================
+
+========== JAVA PROCESSES ==========
+12515 SparkSubmit
+14375 Jps
+11597 Kafka
+
+========== KAFKA OFFSETS ==========
+smartroom-sensor-events:0:0
+smartroom-sensor-events:1:0
+smartroom-sensor-events:2:330

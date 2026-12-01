@@ -1,0 +1,220 @@
+=================================================================
+SMARTROOM - FULL PERFORMANCE ANALYSIS
+=================================================================
+
+========== DATA SUMMARY ==========
+Total stored records: 10082
+Full dataset run: 149dbdf8101044558c7c2417633d84fc
+Full dataset records: 9752
+Full dataset batches: 111
+Resource samples: 426
+
+========== MODEL PERFORMANCE ==========
+records: 9752
+accuracy: 0.9583675143560295
+precision: 0.8865882352941177
+recall: 0.9194729136163983
+f1: 0.9027311931001437
+roc_auc: 0.9911406868220864
+average_precision: 0.9588820469306802
+baseline_accuracy: 0.7898892534864643
+correct_predictions: 9346
+incorrect_predictions: 406
+confusion_matrix: {'TN': 7462, 'FP': 241, 'FN': 165, 'TP': 1884}
+
+Classification report:
+              precision    recall  f1-score   support
+
+       Empty     0.9784    0.9687    0.9735      7703
+    Occupied     0.8866    0.9195    0.9027      2049
+
+    accuracy                         0.9584      9752
+   macro avg     0.9325    0.9441    0.9381      9752
+weighted avg     0.9591    0.9584    0.9586      9752
+
+
+========== LATENCY (MS) ==========
+minimum: 202.6811
+maximum: 8163.6260
+mean: 2931.4200
+median: 2878.9405
+std: 1665.5744
+p95: 5439.0118
+p99: 7333.8724
+
+========== THROUGHPUT ==========
+producer_duration_seconds: 504.21
+producer_events_per_second: 19.341147537732294
+batch_processing_seconds: 53.62209999999999
+active_processing_events_per_second: 181.8653129959476
+replay_to_last_processing_seconds: 553.277217
+replay_to_last_processing_events_per_second: 17.625883915621273
+batch_processing_time: {'minimum': 0.3199, 'maximum': 3.5293, 'mean': 0.4830819819819819, 'median': 0.388, 'std': 0.3409945047767833, 'p95': 0.89225, 'p99': 1.1533500000000008}
+batch_throughput: {'minimum': 10.2003, 'maximum': 303.2564, 'mean': 212.10769729729728, 'median': 238.593, 'std': 72.37966857361029, 'p95': 293.28925000000004, 'p99': 301.44771}
+batches_exceeding_trigger: 0
+
+========== RESOURCE USAGE ==========
+{
+  "samples": 426,
+  "monitor_duration_seconds": 852.367,
+  "full_monitor_window": {
+    "cpu_usage_percent": {
+      "minimum": 0.0,
+      "maximum": 32.753,
+      "mean": 1.8139553990610329,
+      "median": 0.406,
+      "std": 3.2756069767427647,
+      "p95": 6.64175,
+      "p99": 13.844750000000001
+    },
+    "memory_used_mb": {
+      "minimum": 2168.41015625,
+      "maximum": 3516.7734375,
+      "mean": 3161.0993617957747,
+      "median": 3309.30859375,
+      "std": 366.2809679303588,
+      "p95": 3482.4462890625,
+      "p99": 3500.5478515625
+    },
+    "memory_usage_percent": {
+      "minimum": 28.60745116207641,
+      "maximum": 46.396169134050936,
+      "mean": 41.70382404380215,
+      "median": 43.6591221928533,
+      "std": 4.83227994088852,
+      "p95": 45.94329714411459,
+      "p99": 46.18210785235788
+    },
+    "swap_used_mb": {
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "mean": 0.0,
+      "median": 0.0,
+      "std": 0.0,
+      "p95": 0.0,
+      "p99": 0.0
+    },
+    "kafka_rss_mb": {
+      "minimum": 415.84765625,
+      "maximum": 481.7265625,
+      "mean": 461.8668298855634,
+      "median": 469.365234375,
+      "std": 22.777274896453505,
+      "p95": 481.6328125,
+      "p99": 481.7255859375
+    },
+    "spark_rss_mb": {
+      "minimum": 624.55859375,
+      "maximum": 1680.19140625,
+      "mean": 1397.0292143485915,
+      "median": 1511.109375,
+      "std": 313.76634046917616,
+      "p95": 1677.912109375,
+      "p99": 1679.8447265625
+    },
+    "dashboard_rss_mb": {
+      "minimum": 54.37890625,
+      "maximum": 291.20703125,
+      "mean": 264.4344832012911,
+      "median": 280.1796875,
+      "std": 47.74598628967042,
+      "p95": 291.20703125,
+      "p99": 291.20703125
+    }
+  },
+  "active_replay_samples": 254,
+  "active_replay_window": {
+    "cpu_usage_percent": {
+      "minimum": 0.157,
+      "maximum": 32.753,
+      "mean": 2.7012716535433072,
+      "median": 2.283,
+      "std": 3.872997394771282,
+      "p95": 8.956749999999998,
+      "p99": 16.788579999999996
+    },
+    "memory_used_mb": {
+      "minimum": 2312.37890625,
+      "maximum": 3505.26953125,
+      "mean": 3110.5143793061025,
+      "median": 3182.51171875,
+      "std": 253.2409583042429,
+      "p95": 3448.9591796875,
+      "p99": 3504.2050390625
+    },
+    "memory_usage_percent": {
+      "minimum": 30.506805383702435,
+      "maximum": 46.24440013625713,
+      "mean": 41.03646532850707,
+      "median": 41.986313476932395,
+      "std": 3.340963113479725,
+      "p95": 45.501507640757374,
+      "p99": 46.23035647935092
+    },
+    "swap_used_mb": {
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "mean": 0.0,
+      "median": 0.0,
+      "std": 0.0,
+      "p95": 0.0,
+      "p99": 0.0
+    },
+    "kafka_rss_mb": {
+      "minimum": 417.61328125,
+      "maximum": 481.41796875,
+      "mean": 456.43560839074803,
+      "median": 460.443359375,
+      "std": 19.393418243675285,
+      "p95": 481.21484375,
+      "p99": 481.2279296875
+    },
+    "spark_rss_mb": {
+      "minimum": 625.88671875,
+      "maximum": 1680.13671875,
+      "mean": 1339.8874108021653,
+      "median": 1401.96484375,
+      "std": 218.8401530248669,
+      "p95": 1629.78515625,
+      "p99": 1678.8960546875
+    },
+    "dashboard_rss_mb": {
+      "minimum": 244.26171875,
+      "maximum": 289.0546875,
+      "mean": 268.18454724409446,
+      "median": 267.39453125,
+      "std": 13.419116029794303,
+      "p95": 289.0546875,
+      "p99": 289.0546875
+    }
+  }
+}
+
+========== DATA INTEGRITY ==========
+{
+  "total_stored_records": 10082,
+  "unique_events": 10082,
+  "producer_runs": 4,
+  "total_batches": 130,
+  "full_run_records": 9752,
+  "missing_full_run_records": 0,
+  "duplicate_events": 0,
+  "duplicate_kafka_offsets": 0
+}
+[OK] Saved: 01_full_confusion_matrix.png
+[OK] Saved: 02_full_roc_curve.png
+[OK] Saved: 03_precision_recall_curve.png
+[OK] Saved: 04_model_performance_comparison.png
+[OK] Saved: 05_latency_distribution.png
+[OK] Saved: 06_batch_processing_duration.png
+[OK] Saved: 07_streaming_throughput.png
+[OK] Saved: 08_cpu_usage.png
+[OK] Saved: 09_memory_usage.png
+[OK] Saved: 10_service_memory.png
+[OK] Saved: 11_full_occupancy_timeline.png
+
+=================================================================
+SUCCESS: Full performance analysis completed.
+=================================================================
+Plots directory: /home/ezgi/projects/smartroom-analytics/output/performance
+Metrics file: /home/ezgi/projects/smartroom-analytics/output/metrics/full_performance_metrics.json

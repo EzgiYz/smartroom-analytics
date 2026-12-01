@@ -1,0 +1,11 @@
+Metric,Score,Dataset
+Accuracy,0.9332082551594747,Independent Test
+Precision,0.946067415730337,Independent Test
+Recall,0.8662551440329218,Independent Test
+F1 Score,0.9044038668098818,Independent Test
+ROC-AUC,0.9880708873866977,Independent Test
+Accuracy,0.9583675143560295,Full Streaming Replay
+Precision,0.8865882352941177,Full Streaming Replay
+Recall,0.9194729136163983,Full Streaming Replay
+F1 Score,0.9027311931001437,Full Streaming Replay
+ROC-AUC,0.9911406868220864,Full Streaming Replay

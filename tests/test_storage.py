@@ -240,16 +240,60 @@ def main():
     assert offsets_dir.exists()
     assert commits_dir.exists()
 
+    retained_offsets = {
+        int(path.name)
+        for path in offsets_dir.iterdir()
+        if path.is_file() and path.name.isdigit()
+    }
+
+    retained_commits = {
+        int(path.name)
+        for path in commits_dir.iterdir()
+        if path.is_file() and path.name.isdigit()
+    }
+
+    assert retained_offsets, "No retained checkpoint offsets"
+    assert retained_commits, "No retained checkpoint commits"
+
+    latest_commit = max(retained_commits)
+    earliest_offset = min(retained_offsets)
+    earliest_commit = min(retained_commits)
+
+    assert latest_commit in retained_offsets
+
+    historical_batches = 0
+
     for batch_id in df["batch_id"].unique():
 
-        batch_id = str(int(batch_id))
+        batch_id = int(batch_id)
 
-        assert (offsets_dir / batch_id).exists()
+        assert batch_id <= latest_commit, (
+            f"Uncommitted batch: {batch_id}"
+        )
 
-        assert (commits_dir / batch_id).exists()
+        if batch_id >= earliest_offset:
+            assert batch_id in retained_offsets, (
+                f"Missing offset: {batch_id}"
+            )
 
-    print("[OK] Checkpoint offsets validated")
-    print("[OK] Checkpoint commits validated")
+        if batch_id >= earliest_commit:
+            assert batch_id in retained_commits, (
+                f"Missing commit: {batch_id}"
+            )
+        else:
+            historical_batches += 1
+
+        folder = OUTPUT_DIR / f"batch_id={batch_id:08d}"
+
+        assert (folder / "_SUCCESS").exists(), (
+            f"Incomplete Parquet batch: {batch_id}"
+        )
+
+    print(f"[OK] Latest committed batch: {latest_commit}")
+    print(f"[OK] Retained offsets: {len(retained_offsets)}")
+    print(f"[OK] Retained commits: {len(retained_commits)}")
+    print(f"[OK] Historical batches: {historical_batches}")
+    print("[OK] Checkpoint retention validation")
 
     # ======================================
     # 7. BATCH METRICS CONSISTENCY

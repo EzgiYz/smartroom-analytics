@@ -1,0 +1,9 @@
+============================================================
+SMARTROOM - INVALID MESSAGE TEST
+============================================================
+[SENT] Malformed JSON | partition=2 | offset=10082
+[SENT] Empty JSON object | partition=2 | offset=10083
+[SENT] Missing required metadata | partition=2 | offset=10084
+
+Invalid messages sent: 3
+SUCCESS: Invalid test messages acknowledged.

@@ -1,0 +1,14 @@
+============================================================
+SMARTROOM - INVALID MESSAGE VALIDATION
+============================================================
+Stored predictions: 10082
+Unique events: 10082
+
+New batch metrics:
+ batch_id  input_records  valid_records  invalid_records  predictions
+      131              3              0                3            0
+
+Invalid records: 3
+New predictions: 0
+
+SUCCESS: Invalid messages safely rejected.
