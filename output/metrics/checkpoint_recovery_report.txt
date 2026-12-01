@@ -1,0 +1,259 @@
+:: loading settings :: file = /home/ezgi/projects/smartroom-analytics/config/ivysettings.xml
+:: loading settings :: url = jar:file:/home/ezgi/projects/smartroom-analytics/.venv/lib/python3.12/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /home/ezgi/projects/smartroom-analytics/runtime/ivy/cache
+The jars for the packages stored in: /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-e010fd35-fd24-42bb-ad0c-5c8e23e79cec;1.0
+	confs: [default]
+	found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.7 in maven-central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.7 in maven-central
+	found org.apache.kafka#kafka-clients;3.4.1 in maven-central
+	found org.lz4#lz4-java;1.8.0 in maven-central
+	found org.xerial.snappy#snappy-java;1.1.10.5 in maven-central
+	found org.slf4j#slf4j-api;2.0.7 in maven-central
+	found org.apache.hadoop#hadoop-client-runtime;3.3.4 in maven-central
+	found org.apache.hadoop#hadoop-client-api;3.3.4 in maven-central
+	found commons-logging#commons-logging;1.1.3 in maven-central
+	found com.google.code.findbugs#jsr305;3.0.0 in maven-central
+	found org.apache.commons#commons-pool2;2.11.1 in maven-central
+:: resolution report :: resolve 533ms :: artifacts dl 20ms
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   11  |   0   |   0   |   0   ||   11  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-e010fd35-fd24-42bb-ad0c-5c8e23e79cec
+	confs: [default]
+	0 artifacts copied, 11 already retrieved (0kB/8ms)
+26/12/02 00:53:40 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/02 00:53:42 INFO SparkContext: Running Spark version 3.5.7
+26/12/02 00:53:42 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/02 00:53:42 INFO SparkContext: Java version 17.0.21.1
+26/12/02 00:53:42 INFO ResourceUtils: ==============================================================
+26/12/02 00:53:42 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/02 00:53:42 INFO ResourceUtils: ==============================================================
+26/12/02 00:53:42 INFO SparkContext: Submitted application: SmartRoom-Streaming-Consumer
+26/12/02 00:53:42 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/02 00:53:42 INFO ResourceProfile: Limiting resource is cpu
+26/12/02 00:53:42 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/02 00:53:42 INFO SecurityManager: Changing view acls to: ezgi
+26/12/02 00:53:42 INFO SecurityManager: Changing modify acls to: ezgi
+26/12/02 00:53:42 INFO SecurityManager: Changing view acls groups to: 
+26/12/02 00:53:42 INFO SecurityManager: Changing modify acls groups to: 
+26/12/02 00:53:42 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ezgi; groups with view permissions: EMPTY; users with modify permissions: ezgi; groups with modify permissions: EMPTY
+26/12/02 00:53:42 INFO Utils: Successfully started service 'sparkDriver' on port 44329.
+26/12/02 00:53:42 INFO SparkEnv: Registering MapOutputTracker
+26/12/02 00:53:42 INFO SparkEnv: Registering BlockManagerMaster
+26/12/02 00:53:42 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/02 00:53:42 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/02 00:53:42 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/02 00:53:42 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-6395c73f-5de0-45d4-8f05-241c4d6c20ca
+26/12/02 00:53:42 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/02 00:53:42 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/02 00:53:42 INFO JettyUtils: Start Jetty 127.0.0.1:4040 for SparkUI
+26/12/02 00:53:42 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/02 00:53:42 INFO SparkContext: Added JAR file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.7.jar at spark://localhost:44329/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.7.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO SparkContext: Added JAR file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.7.jar at spark://localhost:44329/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.7.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO SparkContext: Added JAR file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.kafka_kafka-clients-3.4.1.jar at spark://localhost:44329/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO SparkContext: Added JAR file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/com.google.code.findbugs_jsr305-3.0.0.jar at spark://localhost:44329/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO SparkContext: Added JAR file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.commons_commons-pool2-2.11.1.jar at spark://localhost:44329/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO SparkContext: Added JAR file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar at spark://localhost:44329/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO SparkContext: Added JAR file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.lz4_lz4-java-1.8.0.jar at spark://localhost:44329/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO SparkContext: Added JAR file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar at spark://localhost:44329/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO SparkContext: Added JAR file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.slf4j_slf4j-api-2.0.7.jar at spark://localhost:44329/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO SparkContext: Added JAR file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar at spark://localhost:44329/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO SparkContext: Added JAR file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/commons-logging_commons-logging-1.1.3.jar at spark://localhost:44329/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO SparkContext: Added file file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.7.jar at file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.7.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Copying /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.7.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.7.jar
+26/12/02 00:53:42 INFO SparkContext: Added file file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.7.jar at file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.7.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Copying /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.7.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.7.jar
+26/12/02 00:53:42 INFO SparkContext: Added file file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.kafka_kafka-clients-3.4.1.jar at file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Copying /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.kafka_kafka-clients-3.4.1.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.kafka_kafka-clients-3.4.1.jar
+26/12/02 00:53:42 INFO SparkContext: Added file file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/com.google.code.findbugs_jsr305-3.0.0.jar at file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Copying /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/com.google.code.findbugs_jsr305-3.0.0.jar
+26/12/02 00:53:42 INFO SparkContext: Added file file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.commons_commons-pool2-2.11.1.jar at file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Copying /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.commons_commons-pool2-2.11.1.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.commons_commons-pool2-2.11.1.jar
+26/12/02 00:53:42 INFO SparkContext: Added file file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar at file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Copying /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar
+26/12/02 00:53:42 INFO SparkContext: Added file file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.lz4_lz4-java-1.8.0.jar at file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Copying /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.lz4_lz4-java-1.8.0.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.lz4_lz4-java-1.8.0.jar
+26/12/02 00:53:42 INFO SparkContext: Added file file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar at file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Copying /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.xerial.snappy_snappy-java-1.1.10.5.jar
+26/12/02 00:53:42 INFO SparkContext: Added file file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.slf4j_slf4j-api-2.0.7.jar at file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Copying /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.slf4j_slf4j-api-2.0.7.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.slf4j_slf4j-api-2.0.7.jar
+26/12/02 00:53:42 INFO SparkContext: Added file file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar at file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Copying /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.hadoop_hadoop-client-api-3.3.4.jar
+26/12/02 00:53:42 INFO SparkContext: Added file file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/commons-logging_commons-logging-1.1.3.jar at file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Copying /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/commons-logging_commons-logging-1.1.3.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/commons-logging_commons-logging-1.1.3.jar
+26/12/02 00:53:42 INFO Executor: Starting executor ID driver on host localhost
+26/12/02 00:53:42 INFO Executor: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/02 00:53:42 INFO Executor: Java version 17.0.21.1
+26/12/02 00:53:42 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/02 00:53:42 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@22db858f for default.
+26/12/02 00:53:42 INFO Executor: Fetching file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.lz4_lz4-java-1.8.0.jar has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.lz4_lz4-java-1.8.0.jar
+26/12/02 00:53:42 INFO Executor: Fetching file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.slf4j_slf4j-api-2.0.7.jar has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.slf4j_slf4j-api-2.0.7.jar
+26/12/02 00:53:42 INFO Executor: Fetching file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.kafka_kafka-clients-3.4.1.jar has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.kafka_kafka-clients-3.4.1.jar
+26/12/02 00:53:42 INFO Executor: Fetching file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.7.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.7.jar has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.7.jar
+26/12/02 00:53:42 INFO Executor: Fetching file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.commons_commons-pool2-2.11.1.jar has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.commons_commons-pool2-2.11.1.jar
+26/12/02 00:53:42 INFO Executor: Fetching file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/commons-logging_commons-logging-1.1.3.jar has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/commons-logging_commons-logging-1.1.3.jar
+26/12/02 00:53:42 INFO Executor: Fetching file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.hadoop_hadoop-client-api-3.3.4.jar
+26/12/02 00:53:42 INFO Executor: Fetching file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/com.google.code.findbugs_jsr305-3.0.0.jar has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/com.google.code.findbugs_jsr305-3.0.0.jar
+26/12/02 00:53:42 INFO Executor: Fetching file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.7.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.7.jar has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.7.jar
+26/12/02 00:53:42 INFO Executor: Fetching file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.xerial.snappy_snappy-java-1.1.10.5.jar
+26/12/02 00:53:42 INFO Executor: Fetching file:///home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: /home/ezgi/projects/smartroom-analytics/runtime/ivy/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar
+26/12/02 00:53:42 INFO Executor: Fetching spark://localhost:44329/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO TransportClientFactory: Successfully created connection to localhost/127.0.0.1:44329 after 19 ms (0 ms spent in bootstraps)
+26/12/02 00:53:42 INFO Utils: Fetching spark://localhost:44329/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp18306285918384898267.tmp
+26/12/02 00:53:42 INFO Utils: /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp18306285918384898267.tmp has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.xerial.snappy_snappy-java-1.1.10.5.jar
+26/12/02 00:53:42 INFO Executor: Adding file:/tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.xerial.snappy_snappy-java-1.1.10.5.jar to class loader default
+26/12/02 00:53:42 INFO Executor: Fetching spark://localhost:44329/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Fetching spark://localhost:44329/jars/commons-logging_commons-logging-1.1.3.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp16139151261973127260.tmp
+26/12/02 00:53:42 INFO Utils: /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp16139151261973127260.tmp has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/commons-logging_commons-logging-1.1.3.jar
+26/12/02 00:53:42 INFO Executor: Adding file:/tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/commons-logging_commons-logging-1.1.3.jar to class loader default
+26/12/02 00:53:42 INFO Executor: Fetching spark://localhost:44329/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Fetching spark://localhost:44329/jars/org.apache.commons_commons-pool2-2.11.1.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp7120833237049920465.tmp
+26/12/02 00:53:42 INFO Utils: /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp7120833237049920465.tmp has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.commons_commons-pool2-2.11.1.jar
+26/12/02 00:53:42 INFO Executor: Adding file:/tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.commons_commons-pool2-2.11.1.jar to class loader default
+26/12/02 00:53:42 INFO Executor: Fetching spark://localhost:44329/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Fetching spark://localhost:44329/jars/org.lz4_lz4-java-1.8.0.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp18223690230930309564.tmp
+26/12/02 00:53:42 INFO Utils: /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp18223690230930309564.tmp has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.lz4_lz4-java-1.8.0.jar
+26/12/02 00:53:42 INFO Executor: Adding file:/tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.lz4_lz4-java-1.8.0.jar to class loader default
+26/12/02 00:53:42 INFO Executor: Fetching spark://localhost:44329/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.7.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Fetching spark://localhost:44329/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.7.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp370756232075238477.tmp
+26/12/02 00:53:42 INFO Utils: /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp370756232075238477.tmp has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.7.jar
+26/12/02 00:53:42 INFO Executor: Adding file:/tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.7.jar to class loader default
+26/12/02 00:53:42 INFO Executor: Fetching spark://localhost:44329/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1796162022063
+26/12/02 00:53:42 INFO Utils: Fetching spark://localhost:44329/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp16123416932611482652.tmp
+26/12/02 00:53:43 INFO Utils: /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp16123416932611482652.tmp has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar
+26/12/02 00:53:43 INFO Executor: Adding file:/tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar to class loader default
+26/12/02 00:53:43 INFO Executor: Fetching spark://localhost:44329/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1796162022063
+26/12/02 00:53:43 INFO Utils: Fetching spark://localhost:44329/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp12249461553591807556.tmp
+26/12/02 00:53:43 INFO Utils: /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp12249461553591807556.tmp has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/com.google.code.findbugs_jsr305-3.0.0.jar
+26/12/02 00:53:43 INFO Executor: Adding file:/tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/com.google.code.findbugs_jsr305-3.0.0.jar to class loader default
+26/12/02 00:53:43 INFO Executor: Fetching spark://localhost:44329/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1796162022063
+26/12/02 00:53:43 INFO Utils: Fetching spark://localhost:44329/jars/org.slf4j_slf4j-api-2.0.7.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp4474965050278058118.tmp
+26/12/02 00:53:43 INFO Utils: /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp4474965050278058118.tmp has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.slf4j_slf4j-api-2.0.7.jar
+26/12/02 00:53:43 INFO Executor: Adding file:/tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.slf4j_slf4j-api-2.0.7.jar to class loader default
+26/12/02 00:53:43 INFO Executor: Fetching spark://localhost:44329/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.7.jar with timestamp 1796162022063
+26/12/02 00:53:43 INFO Utils: Fetching spark://localhost:44329/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.7.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp13120286154989907339.tmp
+26/12/02 00:53:43 INFO Utils: /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp13120286154989907339.tmp has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.7.jar
+26/12/02 00:53:43 INFO Executor: Adding file:/tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.7.jar to class loader default
+26/12/02 00:53:43 INFO Executor: Fetching spark://localhost:44329/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1796162022063
+26/12/02 00:53:43 INFO Utils: Fetching spark://localhost:44329/jars/org.apache.kafka_kafka-clients-3.4.1.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp13947560102353930295.tmp
+26/12/02 00:53:43 INFO Utils: /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp13947560102353930295.tmp has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.kafka_kafka-clients-3.4.1.jar
+26/12/02 00:53:43 INFO Executor: Adding file:/tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.kafka_kafka-clients-3.4.1.jar to class loader default
+26/12/02 00:53:43 INFO Executor: Fetching spark://localhost:44329/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1796162022063
+26/12/02 00:53:43 INFO Utils: Fetching spark://localhost:44329/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp13486358522948417688.tmp
+26/12/02 00:53:43 INFO Utils: /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/fetchFileTemp13486358522948417688.tmp has been previously copied to /tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.hadoop_hadoop-client-api-3.3.4.jar
+26/12/02 00:53:43 INFO Executor: Adding file:/tmp/spark-d2aeb31c-4cff-4bf2-bc24-b64b0e5ab538/userFiles-e6df778c-0ee7-461b-9080-22838899d534/org.apache.hadoop_hadoop-client-api-3.3.4.jar to class loader default
+26/12/02 00:53:43 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 34081.
+26/12/02 00:53:43 INFO NettyBlockTransferService: Server created on localhost:34081
+26/12/02 00:53:43 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/02 00:53:43 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, localhost, 34081, None)
+26/12/02 00:53:43 INFO BlockManagerMasterEndpoint: Registering block manager localhost:34081 with 434.4 MiB RAM, BlockManagerId(driver, localhost, 34081, None)
+26/12/02 00:53:43 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, localhost, 34081, None)
+26/12/02 00:53:43 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, localhost, 34081, None)
+============================================================
+SMARTROOM ANALYTICS - STREAMING CONSUMER
+============================================================
+Spark version: 3.5.7
+Kafka broker: 127.0.0.1:19092
+Kafka topic: smartroom-sensor-events
+Trigger: 5 seconds
+Max offsets: 500
+Spark UI: http://localhost:4040
+
+[OK] Trained pipeline loaded
+ - ImputerModel
+ - VectorAssembler
+ - RandomForestClassificationModel
+[OK] Kafka stream created
+
+[OK] Streaming query started
+Query ID: afb5fd11-7151-4aef-86e3-450bf62b7ccf
+Waiting for Kafka sensor events...
+Press Ctrl+C to stop.
+
+
+============================================================
+MICRO-BATCH: 4
+============================================================
+Input records: 5
+Valid records: 5
+Invalid records: 0
+Predictions: 5
+Predicted occupied: 5
+Predicted empty: 0
+Batch accuracy: 100.00%
+Average event latency: 3726.06 ms
+
+Sample predictions:
++--------+----------------+----------------+---------+----------+--------------------+
+|sequence|Light           |CO2             |Occupancy|prediction|occupied_probability|
++--------+----------------+----------------+---------+----------+--------------------+
+|1       |437.333333333333|1029.66666666667|1        |1         |0.9762803431026106  |
+|2       |437.333333333333|1000.0          |1        |1         |0.9762803431026106  |
+|3       |434.0           |1003.75         |1        |1         |0.9762803431026106  |
+|4       |439.0           |1009.5          |1        |1         |0.9762803431026106  |
+|5       |437.333333333333|1005.66666666667|1        |1         |0.9762803431026106  |
++--------+----------------+----------------+---------+----------+--------------------+
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000004
+Processing time: 3.273 s
+SUCCESS: Batch 4 completed.
+
+============================================================
+MICRO-BATCH: 5
+============================================================
+Input records: 5
+Valid records: 5
+Invalid records: 0
+Predictions: 5
+Predicted occupied: 5
+Predicted empty: 0
+Batch accuracy: 100.00%
+Average event latency: 5036.64 ms
+
+Sample predictions:
++--------+----------------+----------------+---------+----------+--------------------+
+|sequence|Light           |CO2             |Occupancy|prediction|occupied_probability|
++--------+----------------+----------------+---------+----------+--------------------+
+|6       |437.333333333333|1014.33333333333|1        |1         |0.9762803431026106  |
+|7       |434.0           |1018.5          |1        |1         |0.9762803431026106  |
+|8       |437.333333333333|1018.66666666667|1        |1         |0.9762803431026106  |
+|9       |434.0           |1022.0          |1        |1         |0.9762803431026106  |
+|10      |437.333333333333|1027.33333333333|1        |1         |0.9762803431026106  |
++--------+----------------+----------------+---------+----------+--------------------+
+
+[OK] Results saved: /home/ezgi/projects/smartroom-analytics/output/predictions/batch_id=00000005
+Processing time: 1.510 s
+SUCCESS: Batch 5 completed.
+
+STREAMING PROGRESS:
+{
+  "batch_id": 5,
+  "input_rows": 5,
+  "input_rows_per_second": 1.0,
+  "processed_rows_per_second": 2.9797377830750893,
+  "duration_ms": {
+    "addBatch": 1560,
+    "commitOffsets": 41,
+    "getBatch": 0,
+    "latestOffset": 9,
+    "queryPlanning": 21,
+    "triggerExecution": 1678,
+    "walCommit": 44
+  }
+}

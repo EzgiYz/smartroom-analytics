@@ -1,0 +1,39 @@
+============================================================
+SMARTROOM - STORAGE INTEGRITY TEST
+============================================================
+
+Parquet files: 3
+[OK] batch_id=00000001: 9 records
+[OK] batch_id=00000002: 8 records
+[OK] batch_id=00000003: 3 records
+
+========== DATASET SUMMARY ==========
+Total records: 20
+Unique events: 20
+Unique runs: 1
+Unique batches: 3
+[OK] Prediction schema validated
+[OK] No duplicate event IDs
+[OK] No duplicate Kafka offsets
+[OK] Prediction values validated
+[OK] Probability values validated
+[OK] Room status validated
+[OK] Correctness flags validated
+[OK] Source data integrity: 1125359d...
+[OK] Checkpoint offsets validated
+[OK] Checkpoint commits validated
+[OK] Batch metrics consistency
+[OK] Latency values validated
+
+========== STORAGE SUMMARY ==========
+Records: 20
+Correct predictions: 20
+Incorrect predictions: 0
+Accuracy: 1.0000
+Average latency: 3883.79 ms
+Maximum latency: 6210.75 ms
+Duplicate metrics entries: 0
+
+============================================================
+SUCCESS: All storage integrity tests passed.
+============================================================

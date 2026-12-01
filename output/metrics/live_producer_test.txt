@@ -1,0 +1,45 @@
+============================================================
+SMARTROOM ANALYTICS - KAFKA PRODUCER
+============================================================
+Broker: 127.0.0.1:19092
+Topic: smartroom-sensor-events
+Dataset: /home/ezgi/projects/smartroom-analytics/data/processed/streaming.csv
+Room: room-001
+Run ID: 1125359d5b6843a0b4e7acad38cef223
+Interval: 0.5 seconds
+Limit: 20
+[OK] Kafka producer initialized
+
+Starting sensor stream...
+
+[SENT 00001] partition=2 | offset=0 | temp=21.76 | light=437.33 | co2=1029.67 | actual=Occupied
+[SENT 00002] partition=2 | offset=1 | temp=21.79 | light=437.33 | co2=1000.00 | actual=Occupied
+[SENT 00003] partition=2 | offset=2 | temp=21.77 | light=434.00 | co2=1003.75 | actual=Occupied
+[SENT 00004] partition=2 | offset=3 | temp=21.77 | light=439.00 | co2=1009.50 | actual=Occupied
+[SENT 00005] partition=2 | offset=4 | temp=21.79 | light=437.33 | co2=1005.67 | actual=Occupied
+[SENT 00006] partition=2 | offset=5 | temp=21.76 | light=437.33 | co2=1014.33 | actual=Occupied
+[SENT 00007] partition=2 | offset=6 | temp=21.79 | light=434.00 | co2=1018.50 | actual=Occupied
+[SENT 00008] partition=2 | offset=7 | temp=21.79 | light=437.33 | co2=1018.67 | actual=Occupied
+[SENT 00009] partition=2 | offset=8 | temp=21.79 | light=434.00 | co2=1022.00 | actual=Occupied
+[SENT 00010] partition=2 | offset=9 | temp=21.79 | light=437.33 | co2=1027.33 | actual=Occupied
+[SENT 00011] partition=2 | offset=10 | temp=21.79 | light=437.75 | co2=1047.75 | actual=Occupied
+[SENT 00012] partition=2 | offset=11 | temp=21.79 | light=441.75 | co2=1049.00 | actual=Occupied
+[SENT 00013] partition=2 | offset=12 | temp=21.79 | light=442.00 | co2=1061.50 | actual=Occupied
+[SENT 00014] partition=2 | offset=13 | temp=21.79 | light=441.75 | co2=1049.00 | actual=Occupied
+[SENT 00015] partition=2 | offset=14 | temp=21.79 | light=441.50 | co2=1048.00 | actual=Occupied
+[SENT 00016] partition=2 | offset=15 | temp=21.82 | light=438.00 | co2=1049.25 | actual=Occupied
+[SENT 00017] partition=2 | offset=16 | temp=21.82 | light=449.50 | co2=1051.25 | actual=Occupied
+[SENT 00018] partition=2 | offset=17 | temp=21.89 | light=449.50 | co2=1060.50 | actual=Occupied
+[SENT 00019] partition=2 | offset=18 | temp=21.79 | light=449.50 | co2=1059.50 | actual=Occupied
+[SENT 00020] partition=2 | offset=19 | temp=21.82 | light=447.67 | co2=1072.00 | actual=Occupied
+
+============================================================
+PRODUCER SUMMARY
+============================================================
+Run ID: 1125359d5b6843a0b4e7acad38cef223
+Topic: smartroom-sensor-events
+Acknowledged messages: 20
+Duration: 9.70 seconds
+Average throughput: 2.06 events/sec
+SUCCESS: Sensor streaming completed.
+============================================================

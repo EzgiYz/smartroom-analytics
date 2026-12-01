@@ -1,0 +1,35 @@
+============================================================
+SMARTROOM ANALYTICS - KAFKA PRODUCER
+============================================================
+Broker: 127.0.0.1:19092
+Topic: smartroom-sensor-events
+Dataset: /home/ezgi/projects/smartroom-analytics/data/processed/streaming.csv
+Room: room-001
+Run ID: f6175d3bbc7541fda0be852076b2e272
+Interval: 0.5 seconds
+Limit: 10
+[OK] Kafka producer initialized
+
+Starting sensor stream...
+
+[SENT 00001] partition=2 | offset=20 | temp=21.76 | light=437.33 | co2=1029.67 | actual=Occupied
+[SENT 00002] partition=2 | offset=21 | temp=21.79 | light=437.33 | co2=1000.00 | actual=Occupied
+[SENT 00003] partition=2 | offset=22 | temp=21.77 | light=434.00 | co2=1003.75 | actual=Occupied
+[SENT 00004] partition=2 | offset=23 | temp=21.77 | light=439.00 | co2=1009.50 | actual=Occupied
+[SENT 00005] partition=2 | offset=24 | temp=21.79 | light=437.33 | co2=1005.67 | actual=Occupied
+[SENT 00006] partition=2 | offset=25 | temp=21.76 | light=437.33 | co2=1014.33 | actual=Occupied
+[SENT 00007] partition=2 | offset=26 | temp=21.79 | light=434.00 | co2=1018.50 | actual=Occupied
+[SENT 00008] partition=2 | offset=27 | temp=21.79 | light=437.33 | co2=1018.67 | actual=Occupied
+[SENT 00009] partition=2 | offset=28 | temp=21.79 | light=434.00 | co2=1022.00 | actual=Occupied
+[SENT 00010] partition=2 | offset=29 | temp=21.79 | light=437.33 | co2=1027.33 | actual=Occupied
+
+============================================================
+PRODUCER SUMMARY
+============================================================
+Run ID: f6175d3bbc7541fda0be852076b2e272
+Topic: smartroom-sensor-events
+Acknowledged messages: 10
+Duration: 4.66 seconds
+Average throughput: 2.15 events/sec
+SUCCESS: Sensor streaming completed.
+============================================================
