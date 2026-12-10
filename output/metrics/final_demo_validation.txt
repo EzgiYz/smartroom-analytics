@@ -1,0 +1,187 @@
+============================================================
+SMARTROOM - STORAGE INTEGRITY TEST
+============================================================
+
+Parquet files: 144
+[OK] batch_id=00000001: 9 records
+[OK] batch_id=00000002: 8 records
+[OK] batch_id=00000003: 3 records
+[OK] batch_id=00000004: 5 records
+[OK] batch_id=00000005: 5 records
+[OK] batch_id=00000006: 1 records
+[OK] batch_id=00000007: 25 records
+[OK] batch_id=00000008: 24 records
+[OK] batch_id=00000009: 25 records
+[OK] batch_id=00000010: 24 records
+[OK] batch_id=00000011: 25 records
+[OK] batch_id=00000012: 25 records
+[OK] batch_id=00000013: 24 records
+[OK] batch_id=00000014: 25 records
+[OK] batch_id=00000015: 24 records
+[OK] batch_id=00000016: 25 records
+[OK] batch_id=00000017: 24 records
+[OK] batch_id=00000018: 25 records
+[OK] batch_id=00000019: 4 records
+[OK] batch_id=00000020: 36 records
+[OK] batch_id=00000021: 75 records
+[OK] batch_id=00000022: 69 records
+[OK] batch_id=00000023: 94 records
+[OK] batch_id=00000024: 94 records
+[OK] batch_id=00000025: 94 records
+[OK] batch_id=00000026: 94 records
+[OK] batch_id=00000027: 79 records
+[OK] batch_id=00000028: 54 records
+[OK] batch_id=00000029: 94 records
+[OK] batch_id=00000030: 95 records
+[OK] batch_id=00000031: 96 records
+[OK] batch_id=00000032: 94 records
+[OK] batch_id=00000033: 95 records
+[OK] batch_id=00000034: 88 records
+[OK] batch_id=00000035: 49 records
+[OK] batch_id=00000036: 96 records
+[OK] batch_id=00000037: 97 records
+[OK] batch_id=00000038: 97 records
+[OK] batch_id=00000039: 96 records
+[OK] batch_id=00000040: 97 records
+[OK] batch_id=00000041: 88 records
+[OK] batch_id=00000042: 48 records
+[OK] batch_id=00000043: 97 records
+[OK] batch_id=00000044: 96 records
+[OK] batch_id=00000045: 97 records
+[OK] batch_id=00000046: 97 records
+[OK] batch_id=00000047: 96 records
+[OK] batch_id=00000048: 97 records
+[OK] batch_id=00000049: 40 records
+[OK] batch_id=00000050: 97 records
+[OK] batch_id=00000051: 96 records
+[OK] batch_id=00000052: 97 records
+[OK] batch_id=00000053: 96 records
+[OK] batch_id=00000054: 97 records
+[OK] batch_id=00000055: 96 records
+[OK] batch_id=00000056: 40 records
+[OK] batch_id=00000057: 97 records
+[OK] batch_id=00000058: 97 records
+[OK] batch_id=00000059: 97 records
+[OK] batch_id=00000060: 96 records
+[OK] batch_id=00000061: 97 records
+[OK] batch_id=00000062: 97 records
+[OK] batch_id=00000063: 40 records
+[OK] batch_id=00000064: 98 records
+[OK] batch_id=00000065: 97 records
+[OK] batch_id=00000066: 97 records
+[OK] batch_id=00000067: 97 records
+[OK] batch_id=00000068: 97 records
+[OK] batch_id=00000069: 97 records
+[OK] batch_id=00000070: 40 records
+[OK] batch_id=00000071: 97 records
+[OK] batch_id=00000072: 97 records
+[OK] batch_id=00000073: 97 records
+[OK] batch_id=00000074: 97 records
+[OK] batch_id=00000075: 97 records
+[OK] batch_id=00000076: 97 records
+[OK] batch_id=00000077: 40 records
+[OK] batch_id=00000078: 98 records
+[OK] batch_id=00000079: 97 records
+[OK] batch_id=00000080: 97 records
+[OK] batch_id=00000081: 97 records
+[OK] batch_id=00000082: 97 records
+[OK] batch_id=00000083: 97 records
+[OK] batch_id=00000084: 40 records
+[OK] batch_id=00000085: 98 records
+[OK] batch_id=00000086: 97 records
+[OK] batch_id=00000087: 97 records
+[OK] batch_id=00000088: 98 records
+[OK] batch_id=00000089: 97 records
+[OK] batch_id=00000090: 97 records
+[OK] batch_id=00000091: 97 records
+[OK] batch_id=00000092: 98 records
+[OK] batch_id=00000093: 97 records
+[OK] batch_id=00000094: 27 records
+[OK] batch_id=00000095: 84 records
+[OK] batch_id=00000096: 97 records
+[OK] batch_id=00000097: 97 records
+[OK] batch_id=00000098: 97 records
+[OK] batch_id=00000099: 97 records
+[OK] batch_id=00000100: 98 records
+[OK] batch_id=00000101: 52 records
+[OK] batch_id=00000102: 88 records
+[OK] batch_id=00000103: 97 records
+[OK] batch_id=00000104: 98 records
+[OK] batch_id=00000105: 97 records
+[OK] batch_id=00000106: 97 records
+[OK] batch_id=00000107: 97 records
+[OK] batch_id=00000108: 53 records
+[OK] batch_id=00000109: 85 records
+[OK] batch_id=00000110: 97 records
+[OK] batch_id=00000111: 98 records
+[OK] batch_id=00000112: 97 records
+[OK] batch_id=00000113: 97 records
+[OK] batch_id=00000114: 98 records
+[OK] batch_id=00000115: 97 records
+[OK] batch_id=00000116: 97 records
+[OK] batch_id=00000117: 98 records
+[OK] batch_id=00000118: 61 records
+[OK] batch_id=00000119: 51 records
+[OK] batch_id=00000120: 97 records
+[OK] batch_id=00000121: 98 records
+[OK] batch_id=00000122: 97 records
+[OK] batch_id=00000123: 97 records
+[OK] batch_id=00000124: 98 records
+[OK] batch_id=00000125: 96 records
+[OK] batch_id=00000126: 47 records
+[OK] batch_id=00000127: 97 records
+[OK] batch_id=00000128: 97 records
+[OK] batch_id=00000129: 97 records
+[OK] batch_id=00000130: 56 records
+[OK] batch_id=00000132: 4 records
+[OK] batch_id=00000133: 24 records
+[OK] batch_id=00000134: 25 records
+[OK] batch_id=00000135: 13 records
+[OK] batch_id=00000136: 25 records
+[OK] batch_id=00000137: 24 records
+[OK] batch_id=00000138: 25 records
+[OK] batch_id=00000139: 25 records
+[OK] batch_id=00000140: 24 records
+[OK] batch_id=00000141: 25 records
+[OK] batch_id=00000142: 14 records
+[OK] batch_id=00000143: 24 records
+[OK] batch_id=00000144: 25 records
+[OK] batch_id=00000145: 23 records
+
+========== DATASET SUMMARY ==========
+Total records: 10382
+Unique events: 10382
+Unique runs: 5
+Unique batches: 144
+[OK] Prediction schema validated
+[OK] No duplicate event IDs
+[OK] No duplicate Kafka offsets
+[OK] Prediction values validated
+[OK] Probability values validated
+[OK] Room status validated
+[OK] Correctness flags validated
+[OK] Source data integrity: 1125359d...
+[OK] Source data integrity: 149dbdf8...
+[OK] Source data integrity: 44711934...
+[OK] Source data integrity: 98b833d8...
+[OK] Source data integrity: f6175d3b...
+[OK] Latest committed batch: 145
+[OK] Retained offsets: 101
+[OK] Retained commits: 101
+[OK] Historical batches: 44
+[OK] Checkpoint retention validation
+[OK] Batch metrics consistency
+[OK] Latency values validated
+
+========== STORAGE SUMMARY ==========
+Records: 10382
+Correct predictions: 9970
+Incorrect predictions: 412
+Accuracy: 0.9603
+Average latency: 2944.56 ms
+Maximum latency: 8163.63 ms
+Duplicate metrics entries: 0
+
+============================================================
+SUCCESS: All storage integrity tests passed.
+============================================================
