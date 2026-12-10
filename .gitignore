@@ -36,3 +36,10 @@ data/raw/
 
 # Generated datasets
 /data/processed/
+
+# Windows metadata
+*:Zone.Identifier
+
+# Temporary submission archives
+SmartRoom_Documentation_Materials.zip
+SmartRoom_Analytics_Source_Code.zip
